@@ -1,0 +1,43 @@
+Rozbuduj istniejącą aplikację PWA (Windows + Android, GitHub Pages, offline-first) o zakładkę **„Drużyny i boiska”** oraz interaktywną mapę.
+
+### 1. Pozyskanie danych z 90minut.pl (krok build/skryptowy, nie w przeglądarce)
+Napisz skrypt (np. `scripts/fetch_90minut.py` lub Node) uruchamiany lokalnie na Windowsie, który pobierze listy drużyn z poniższych stron:
+- http://www.90minut.pl/liga/1/liga15175.html
+- http://www.90minut.pl/liga/1/liga15170.html
+- http://www.90minut.pl/liga/1/liga14856.html
+- http://www.90minut.pl/liga/1/liga14817.html
+- http://www.90minut.pl/liga/1/liga14959.html
+- http://www.90minut.pl/liga/1/liga14767.html
+- http://www.90minut.pl/liga/1/liga15119.html
+- http://www.90minut.pl/liga/1/liga15098.html
+- http://www.90minut.pl/liga/1/liga14928.html
+- http://www.90minut.pl/liga/1/liga14927.html
+- http://www.90minut.pl/liga/1/liga14747.html
+
+Wymagania dla skryptu:
+- Obsłuż poprawne kodowanie stron (np. ISO-8859-2 / Windows-1250), nagłówki `User-Agent` i pauzy między żądaniami.
+- Zapisz wynik do statycznego pliku `src/data/senior_teams.json` (z metadanymi: nazwa, liga/źródło, miejscowość, opcjonalnie `lat`/`lng` – geokodowanie z cachem w osobnym pliku, żeby nie odpytywać API przy każdym uruchomieniu).
+- Jeśli któryś URL zwróci błąd lub blokadę, wypisz raport i zostaw miejsce na ręczne uzupełnienie (nie przerywaj całej aplikacji).
+
+### 2. Reguły domenowe (TYLKO seniorzy + gospodarz)
+- Do statystyk i mapy wliczaj **wyłącznie drużyny seniorskie** (odfiltruj rezerwy/młodzież jeśli trafią z tabel lub oznacz je flagą `isSenior: false` z możliwością przełączania w widoku podglądu).
+- **Boisko / miejsce „odwiedzone”** liczy się **tylko wtedy**, gdy dana drużyna występuje w meczu jako **gospodarz** (pierwsza drużyna przed `vs` / `Vs` w kolumnie `Drużyny` z `Sedziowane_mecze1.xlsx`, z obsługą sparingów i meczów oficjalnych).
+- **Dopasowanie nazw z arkusza do listy 90minut**: zaimplementuj normalizację (skróty typu `Sos.`, `DG`, `vs`) + słownik aliasów zapisywany lokalnie, żeby użytkownik mógł ręcznie podpiąć nieznany skrót z meczu do drużyny z listy.
+
+### 3. Zakładka „Drużyny i boiska” (CRUD + statystyki)
+- Lista wszystkich seniorskich drużyn z możliwością filtrowania (wszystkie / sędziowane / niesędziowane / odwiedzone jako gospodarz / brak koordynatów).
+- **Pełna edycja listy**: dodawanie nowych drużyn i miejsc (nazwa, miejscowość, liga, `lat`/`lng`, status seniorski), edycja, usuwanie, zarządzanie aliasami — zapisywane w `IndexedDB`/`localStorage` jako nakładka na `senior_teams.json` + eksport/import JSON.
+- Podgląd historii meczów dla wybranej drużyny (jako gospodarz i jako gość, role z arkusza: `Główny`, `Asystent`, `Główny (2)`).
+- **Karty KPI (tylko seniorzy)**:
+  - `% drużyn, którym sędziowałem` (unikalne drużyny seniorskie z meczów / wszystkie seniorskie).
+  - `% drużyn, na których boiskach byłem` (unikalne drużyny seniorskie, u których byłem jako gospodarz / wszystkie seniorskie).
+  - Liczniki bezwzględne (np. `18 / 64`).
+
+### 4. Mapa (Windows + Android, offline-friendly)
+- Osadź interaktywną mapę (np. Leaflet z kafelkami OSM — z wyraźnym komunikatem w trybie offline, że kafelki wymagają cache/sieci, ale pinezki i lista działają zawsze).
+- Dwie warstwy/kolory markerów:
+  1. Wszystkie miejsca/drużyny seniorskie z listy.
+  2. Miejsca, na których byłem (gospodarz w moich meczach) — wyróżnione kolorem/ikoną + kliknięcie pokazuje listę meczów i sumę km/zarobków w tym miejscu.
+- W trybie PWA na Androidzie i Windowsie zadbaj o czytelny bottom-sheet/panel boczny z listą miejsc bez koordynatów do uzupełnienia.
+
+Zwróć strukturę plików, kod skryptu pobierającego, moduł dopasowania nazw, komponent zakładki + mapy oraz krótką instrukcję wdrożenia na GitHub Pages.

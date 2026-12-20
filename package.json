@@ -1,0 +1,12 @@
+{
+  "name": "sedziowanie-mecze",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PWA do ewidencji sędziowanych meczów, weryfikacji przelewów i podsumowań sezonów (Windows + Android).",
+  "scripts": {
+    "start": "npx --yes http-server . -p 8080 -c-1",
+    "test": "node tools/verify-pwa.mjs && node tests/import.test.mjs && node tests/teams.test.mjs && node tests/e2e.test.mjs && node tests/sync.test.mjs",
+    "teams": "node tools/fetch-90minut.mjs",
+    "assets": "node tools/build-assets.mjs"
+  }
+}

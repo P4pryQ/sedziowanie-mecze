@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sędziowanie – mecze</title>
+  <meta name="description" content="Ewidencja sędziowanych meczów, rozliczenia przelewów i podsumowania sezonów. Działa offline.">
+  <meta name="theme-color" content="#1b64be" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="application-name" content="Sędziowanie">
+  <meta name="msapplication-TileColor" content="#1b64be">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="stylesheet" href="css/app.css">
+  <script>
+    // Ustaw motyw przed pierwszym renderem (bez mignięcia).
+    (function () {
+      try {
+        var s = JSON.parse(localStorage.getItem('sm.settings') || '{}');
+        if (s.theme === 'light' || s.theme === 'dark') document.documentElement.dataset.theme = s.theme;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="app">
+    <header class="titlebar">
+      <div class="titlebar-drag">
+        <img src="icons/icon.svg" alt="" class="brand-icon" width="24" height="24">
+        <span class="brand">Sędziowanie</span>
+        <span class="view-title" id="view-title"></span>
+      </div>
+      <div class="titlebar-actions">
+        <span class="offline-badge" id="offline-badge" hidden>offline</span>
+        <button class="btn btn-accent btn-sm" id="install-btn" hidden title="Zainstaluj aplikację">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
+          <span>Zainstaluj</span>
+        </button>
+        <button class="icon-btn sync-btn" id="sync-btn" data-state="off" title="Synchronizacja" aria-label="Synchronizacja">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a5 5 0 1 1 .9-9.9A6 6 0 0 1 19 10a4 4 0 0 1-1 7.9H7z"/><path class="sync-arrows" d="M10 13.5a2.5 2.5 0 0 1 4.3-1.7M14 15.5a2.5 2.5 0 0 1-4.3 1.7"/></svg>
+          <span class="sync-dot" aria-hidden="true"></span>
+        </button>
+        <button class="icon-btn" id="theme-btn" title="Przełącz motyw (T)" aria-label="Przełącz motyw">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <nav class="nav" id="nav" aria-label="Nawigacja główna">
+      <a href="#/mecze" data-route="mecze" data-key="1">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        <span>Mecze</span><kbd>1</kbd>
+      </a>
+      <a href="#/rozliczenia" data-route="rozliczenia" data-key="2">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v12H3zM3 11h18M7 15h4"/></svg>
+        <span>Rozliczenia</span><kbd>2</kbd>
+      </a>
+      <a href="#/podsumowania" data-route="podsumowania" data-key="3">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10m7 10V4m7 16v-7"/></svg>
+        <span>Podsumowania</span><kbd>3</kbd>
+      </a>
+      <a href="#/druzyny" data-route="druzyny" data-key="4">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <span>Drużyny</span><kbd>4</kbd>
+      </a>
+      <a href="#/dane" data-route="dane" data-key="5">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v3h16v-3"/></svg>
+        <span>Dane</span><kbd>5</kbd>
+      </a>
+      <a href="#/ustawienia" data-route="ustawienia" data-key="6">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M4.9 4.9l2.1 2.1m10 10 2.1 2.1M4.9 19.1 7 17m10-10 2.1-2.1"/></svg>
+        <span>Ustawienia</span><kbd>6</kbd>
+      </a>
+    </nav>
+
+    <main class="main" id="view" tabindex="-1"></main>
+
+    <button class="fab" id="fab" title="Dodaj mecz (N)" aria-label="Dodaj mecz">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    </button>
+  </div>
+
+  <dialog id="dialog" class="dialog"></dialog>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <div id="print-root" class="print-root"></div>
+
+  <noscript>Ta aplikacja wymaga włączonej obsługi JavaScript.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4789 @@
+{
+ "v2|Ujejsce, Dąbrowa Górnicza": {
+  "list": [
+   {
+    "lat": 50.39599,
+    "lng": 19.24171,
+    "name": "Ujejsce",
+    "label": "Ujejsce, Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.39725,
+    "lng": 19.24434,
+    "name": "Ujejsce",
+    "label": "Ujejsce, Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:12.874Z"
+ },
+ "v2|Dąbrowa Górnicza": {
+  "list": [
+   {
+    "lat": 50.36962,
+    "lng": 19.28905,
+    "name": "Dąbrowa Górnicza",
+    "label": "Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.36962,
+    "lng": 19.28905,
+    "name": "Dąbrowa Górnicza",
+    "label": "Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.33087,
+    "lng": 19.20789,
+    "name": "Dąbrowa Górnicza",
+    "label": "Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:13.330Z"
+ },
+ "v2|Piaski, Czeladź": {
+  "list": [
+   {
+    "lat": 50.30491,
+    "lng": 19.09449,
+    "name": "Piaski",
+    "label": "Piaski, Czeladź, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-253, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:14.563Z"
+ },
+ "v2|Czeladź": {
+  "list": [
+   {
+    "lat": 50.31846,
+    "lng": 19.07366,
+    "name": "Czeladź",
+    "label": "Czeladź, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.31914,
+    "lng": 19.07842,
+    "name": "Czeladź",
+    "label": "Czeladź, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:15.537Z"
+ },
+ "v2|Zagłębie Dąbrowa Górnicza": {
+  "list": [
+   {
+    "lat": 50.3299,
+    "lng": 19.19854,
+    "name": "Zagłębie Dąbrowskie",
+    "label": "Zagłębie Dąbrowskie, Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-306, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:17.077Z"
+ },
+ "v2|Górnicza": {
+  "list": [
+   {
+    "lat": 50.33087,
+    "lng": 19.20789,
+    "name": "Dąbrowa Górnicza",
+    "label": "Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.36962,
+    "lng": 19.28905,
+    "name": "Dąbrowa Górnicza",
+    "label": "Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.36962,
+    "lng": 19.28905,
+    "name": "Dąbrowa Górnicza",
+    "label": "Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:18.265Z"
+ },
+ "v2|Tucznawa, Dąbrowa Górnicza": {
+  "list": [
+   {
+    "lat": 50.39013,
+    "lng": 19.31296,
+    "name": "Tucznawa",
+    "label": "Tucznawa, Tucznawa-Bugaj-Sikorka, Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-456, Polska"
+   },
+   {
+    "lat": 50.38849,
+    "lng": 19.31166,
+    "name": "Tucznawa-Bugaj-Sikorka",
+    "label": "Tucznawa-Bugaj-Sikorka, Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:18.893Z"
+ },
+ "v2|Sosnowiec": {
+  "list": [
+   {
+    "lat": 50.27124,
+    "lng": 19.21556,
+    "name": "Sosnowiec",
+    "label": "Sosnowiec, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.27808,
+    "lng": 19.13429,
+    "name": "Sosnowiec",
+    "label": "Sosnowiec, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 51.88515,
+    "lng": 19.5743,
+    "name": "Sosnowiec",
+    "label": "Sosnowiec, gmina Stryków, powiat zgierski, województwo łódzkie, 95-010, Polska"
+   },
+   {
+    "lat": 52.07618,
+    "lng": 17.05737,
+    "name": "Sosnowiec",
+    "label": "Sosnowiec, gmina Śrem, powiat śremski, województwo wielkopolskie, 63-100, Polska"
+   },
+   {
+    "lat": 51.18611,
+    "lng": 19.67333,
+    "name": "Sosnowiec",
+    "label": "Sosnowiec, Marianek, gmina Gorzkowice, powiat piotrkowski, województwo łódzkie, 97-350, Polska"
+   },
+   {
+    "lat": 50.59046,
+    "lng": 20.05531,
+    "name": "Sosnowiec",
+    "label": "Sosnowiec, gmina Sędziszów, powiat jędrzejowski, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 53.12301,
+    "lng": 21.79422,
+    "name": "Sosnowiec",
+    "label": "Sosnowiec, gmina Miastkowo, powiat łomżyński, województwo podlaskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:19.966Z"
+ },
+ "v2|JavaFit Sosnowiec": {
+  "list": [],
+  "at": "2026-12-20T19:47:21.278Z"
+ },
+ "v2|Dąbie": {
+  "list": [
+   {
+    "lat": 52.08717,
+    "lng": 18.82207,
+    "name": "Dąbie",
+    "label": "Dąbie, gmina Dąbie, powiat kolski, województwo wielkopolskie, 62-660, Polska"
+   },
+   {
+    "lat": 51.48731,
+    "lng": 16.48934,
+    "name": "Dąbie",
+    "label": "Dąbie, gmina Wińsko, powiat wołowski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 53.40052,
+    "lng": 14.67185,
+    "name": "Dąbie",
+    "label": "Dąbie, Prawobrzeże, Szczecin, województwo zachodniopomorskie, Polska"
+   },
+   {
+    "lat": 54.20317,
+    "lng": 22.16007,
+    "name": "Dąbie",
+    "label": "Dąbie, gmina Gołdap, powiat gołdapski, województwo warmińsko-mazurskie, Polska"
+   },
+   {
+    "lat": 52.0998,
+    "lng": 19.16555,
+    "name": "Dąbie",
+    "label": "Dąbie, gmina Łęczyca, powiat łęczycki, województwo łódzkie, 99-100, Polska"
+   },
+   {
+    "lat": 51.48305,
+    "lng": 16.49245,
+    "name": "Dąbie",
+    "label": "Dąbie, gmina Wińsko, powiat wołowski, województwo dolnośląskie, 56-160, Polska"
+   },
+   {
+    "lat": 51.9336,
+    "lng": 22.24788,
+    "name": "Dąbie",
+    "label": "Dąbie, gmina Łuków, powiat łukowski, województwo lubelskie, 21-400, Polska"
+   },
+   {
+    "lat": 51.21292,
+    "lng": 20.08014,
+    "name": "Dąbie",
+    "label": "Dąbie, gmina Żarnów, powiat opoczyński, województwo łódzkie, Polska"
+   },
+   {
+    "lat": 52.58222,
+    "lng": 18.77,
+    "name": "Dąbie Kujawskie",
+    "label": "Dąbie Kujawskie, gmina Lubraniec, powiat włocławski, województwo kujawsko-pomorskie, 87-890, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:22.314Z"
+ },
+ "v2|Orzeł Dąbie": {
+  "list": [],
+  "at": "2026-12-20T19:47:23.286Z"
+ },
+ "v2|Jaworzno": {
+  "list": [
+   {
+    "lat": 50.20344,
+    "lng": 19.27216,
+    "name": "Jaworzno",
+    "label": "Jaworzno, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.1895,
+    "lng": 19.27251,
+    "name": "Jaworzno",
+    "label": "Jaworzno, województwo śląskie, Polska"
+   },
+   {
+    "lat": 51.02592,
+    "lng": 18.64839,
+    "name": "Jaworzno",
+    "label": "Jaworzno, gmina Rudniki, powiat oleski, województwo opolskie, 46-325, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:24.867Z"
+ },
+ "v2|Akademia Jaworzno": {
+  "list": [],
+  "at": "2026-12-20T19:47:25.537Z"
+ },
+ "v2|Niegowonice": {
+  "list": [
+   {
+    "lat": 50.38819,
+    "lng": 19.42254,
+    "name": "Niegowonice",
+    "label": "Niegowonice, gmina Łazy, powiat zawierciański, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:26.635Z"
+ },
+ "v2|Płomień Niegowonice": {
+  "list": [],
+  "at": "2026-12-20T19:47:27.695Z"
+ },
+ "v2|Strzemieszyce Małe, Dąbrowa Górnicza": {
+  "list": [
+   {
+    "lat": 50.32143,
+    "lng": 19.33365,
+    "name": "Strzemieszyce Małe",
+    "label": "Strzemieszyce Małe, Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.32984,
+    "lng": 19.33363,
+    "name": "Strzemieszyce Małe",
+    "label": "Strzemieszyce Małe, Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:29.301Z"
+ },
+ "v2|Preczów": {
+  "list": [
+   {
+    "lat": 50.36889,
+    "lng": 19.17861,
+    "name": "Preczów",
+    "label": "Preczów, gmina Psary, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-512, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:30.670Z"
+ },
+ "v2|Wysoka": {
+  "list": [
+   {
+    "lat": 53.18293,
+    "lng": 17.07971,
+    "name": "Wysoka",
+    "label": "Wysoka, gmina Wysoka, powiat pilski, województwo wielkopolskie, 89-320, Polska"
+   },
+   {
+    "lat": 54.00633,
+    "lng": 19.49621,
+    "name": "Wysoka",
+    "label": "Wysoka, gmina Rychliki, powiat elbląski, województwo warmińsko-mazurskie, 14-411, Polska"
+   },
+   {
+    "lat": 53.23427,
+    "lng": 20.10077,
+    "name": "Wysoka",
+    "label": "Wysoka, gmina Działdowo, powiat działdowski, województwo warmińsko-mazurskie, 13-200, Polska"
+   },
+   {
+    "lat": 51.04846,
+    "lng": 17.00218,
+    "name": "Wysoka",
+    "label": "Wysoka, gmina Kobierzyce, powiat wrocławski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 52.37493,
+    "lng": 15.45856,
+    "name": "Wysoka",
+    "label": "Wysoka, gmina Międzyrzecz, powiat międzyrzecki, województwo lubuskie, 66-305, Polska"
+   },
+   {
+    "lat": 52.62185,
+    "lng": 17.24124,
+    "name": "Wysoka",
+    "label": "Wysoka, gmina Skoki, powiat wągrowiecki, województwo wielkopolskie, 62-085, Polska"
+   },
+   {
+    "lat": 53.54162,
+    "lng": 18.10106,
+    "name": "Wysoka",
+    "label": "Wysoka, gmina Cekcyn, powiat tucholski, województwo kujawsko-pomorskie, 89-512, Polska"
+   },
+   {
+    "lat": 50.83834,
+    "lng": 18.43731,
+    "name": "Wysoka",
+    "label": "Wysoka, gmina Olesno, powiat oleski, województwo opolskie, 46-300, Polska"
+   },
+   {
+    "lat": 50.02162,
+    "lng": 17.82287,
+    "name": "Wysoka",
+    "label": "Wysoka, gmina Branice, powiat głubczycki, województwo opolskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:31.244Z"
+ },
+ "v2|Niwka Sosnowiec": {
+  "list": [
+   {
+    "lat": 50.24384,
+    "lng": 19.15984,
+    "name": "Niwka",
+    "label": "Niwka, Sosnowiec, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-208, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:32.190Z"
+ },
+ "v2|Łazy": {
+  "list": [
+   {
+    "lat": 50.42761,
+    "lng": 19.39485,
+    "name": "Łazy",
+    "label": "Łazy, gmina Łazy, powiat zawierciański, województwo śląskie, 42-450, Polska"
+   },
+   {
+    "lat": 51.50111,
+    "lng": 16.54787,
+    "name": "Łazy",
+    "label": "Łazy, gmina Wińsko, powiat wołowski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 49.82532,
+    "lng": 18.89013,
+    "name": "Łazy",
+    "label": "Łazy, gmina Jasienica, powiat bielski, województwo śląskie, Polska"
+   },
+   {
+    "lat": 51.90101,
+    "lng": 14.86655,
+    "name": "Łazy",
+    "label": "Łazy, gmina Gubin, powiat krośnieński, województwo lubuskie, 66-633, Polska"
+   },
+   {
+    "lat": 53.22389,
+    "lng": 20.79306,
+    "name": "Łazy",
+    "label": "Łazy, Dąbrowa, gmina Chorzele, powiat przasnyski, województwo mazowieckie, 06-330, Polska"
+   },
+   {
+    "lat": 51.9175,
+    "lng": 22.42056,
+    "name": "Łazy",
+    "label": "Łazy, gmina Łuków, powiat łukowski, województwo lubelskie, 21-400, Polska"
+   },
+   {
+    "lat": 54.30728,
+    "lng": 16.19702,
+    "name": "Łazy",
+    "label": "Łazy, gmina Sianów, powiat koszaliński, województwo zachodniopomorskie, 76-002, Polska"
+   },
+   {
+    "lat": 53.09403,
+    "lng": 19.8563,
+    "name": "Łazy",
+    "label": "Łazy, gmina Lubowidz, powiat żuromiński, województwo mazowieckie, 09-304, Polska"
+   },
+   {
+    "lat": 52.12562,
+    "lng": 17.94747,
+    "name": "Łazy",
+    "label": "Łazy, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska"
+   },
+   {
+    "lat": 51.5013,
+    "lng": 16.55683,
+    "name": "Łazy",
+    "label": "Łazy, gmina Wińsko, powiat wołowski, województwo dolnośląskie, 56-160, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:33.292Z"
+ },
+ "v2|Łazowianka Łazy": {
+  "list": [],
+  "at": "2026-12-20T19:47:34.384Z"
+ },
+ "v2|Psary": {
+  "list": [
+   {
+    "lat": 50.86914,
+    "lng": 17.36217,
+    "name": "Psary",
+    "label": "Psary, gmina Oława, powiat oławski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 51.56227,
+    "lng": 21.61942,
+    "name": "Psary",
+    "label": "Psary, gmina Kozienice, powiat kozienicki, województwo mazowieckie, Polska"
+   },
+   {
+    "lat": 52.69334,
+    "lng": 19.899,
+    "name": "Psary",
+    "label": "Psary, gmina Drobin, powiat płocki, województwo mazowieckie, 09-209, Polska"
+   },
+   {
+    "lat": 51.92837,
+    "lng": 19.10658,
+    "name": "Psary",
+    "label": "Psary, gmina Dalików, powiat poddębicki, województwo łódzkie, Polska"
+   },
+   {
+    "lat": 52.03137,
+    "lng": 19.65754,
+    "name": "Psary",
+    "label": "Psary, gmina Bielawy, powiat łowicki, województwo łódzkie, 99-423, Polska"
+   },
+   {
+    "lat": 52.35,
+    "lng": 18.75,
+    "name": "Psary",
+    "label": "Psary, gmina Babiak, powiat kolski, województwo wielkopolskie, 62-620, Polska"
+   },
+   {
+    "lat": 51.99046,
+    "lng": 18.61837,
+    "name": "Psary",
+    "label": "Psary, gmina Przykona, powiat turecki, województwo wielkopolskie, Polska"
+   },
+   {
+    "lat": 51.87675,
+    "lng": 20.3095,
+    "name": "Psary",
+    "label": "Psary, gmina Nowy Kawęczyn, powiat skierniewicki, województwo łódzkie, 96-115, Polska"
+   },
+   {
+    "lat": 51.35318,
+    "lng": 20.14826,
+    "name": "Psary",
+    "label": "Psary, gmina Sławno, powiat opoczyński, województwo łódzkie, Polska"
+   },
+   {
+    "lat": 50.7239,
+    "lng": 19.81478,
+    "name": "Psary",
+    "label": "Psary, gmina Secemin, powiat włoszczowski, województwo świętokrzyskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:35.493Z"
+ },
+ "v2|Iskra Psary": {
+  "list": [],
+  "at": "2026-12-20T19:47:36.663Z"
+ },
+ "v2|Grodziec, Będzin": {
+  "list": [
+   {
+    "lat": 50.34908,
+    "lng": 19.08315,
+    "name": "Grodziec",
+    "label": "Grodziec, Będzin, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-506, Polska"
+   },
+   {
+    "lat": 50.35211,
+    "lng": 19.09269,
+    "name": "Grodziec",
+    "label": "Grodziec, Będzin, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-506, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:37.738Z"
+ },
+ "v2|Będzin": {
+  "list": [
+   {
+    "lat": 50.33563,
+    "lng": 19.11733,
+    "name": "Będzin",
+    "label": "Będzin, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.32308,
+    "lng": 19.13222,
+    "name": "Będzin",
+    "label": "Będzin, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 51.44528,
+    "lng": 17.49528,
+    "name": "Będzin",
+    "label": "Będzin, Droździęcin, gmina Twardogóra, powiat oleśnicki, województwo dolnośląskie, 56-416, Polska"
+   },
+   {
+    "lat": 52.97755,
+    "lng": 14.97751,
+    "name": "Będzin",
+    "label": "Będzin, gmina Lipiany, powiat pyrzycki, województwo zachodniopomorskie, 74-240, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:38.812Z"
+ },
+ "v2|Łagisza, Będzin": {
+  "list": [
+   {
+    "lat": 50.35413,
+    "lng": 19.13569,
+    "name": "Łagisza",
+    "label": "Łagisza, Będzin, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.35007,
+    "lng": 19.13733,
+    "name": "Łagisza",
+    "label": "Łagisza, Będzin, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-500, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:39.967Z"
+ },
+ "v2|Sarnów": {
+  "list": [
+   {
+    "lat": 51.36242,
+    "lng": 19.01384,
+    "name": "Sarnów",
+    "label": "Sarnów, gmina Widawa, powiat łaski, województwo łódzkie, 98-170, Polska"
+   },
+   {
+    "lat": 51.84794,
+    "lng": 19.14,
+    "name": "Sarnów",
+    "label": "Sarnów, gmina Dalików, powiat poddębicki, województwo łódzkie, Polska"
+   },
+   {
+    "lat": 51.06256,
+    "lng": 18.20066,
+    "name": "Sarnów",
+    "label": "Sarnów, gmina Byczyna, powiat kluczborski, województwo opolskie, 46-220, Polska"
+   },
+   {
+    "lat": 51.85525,
+    "lng": 22.30103,
+    "name": "Sarnów",
+    "label": "Sarnów, gmina Stanin, powiat łukowski, województwo lubelskie, 21-421, Polska"
+   },
+   {
+    "lat": 50.47817,
+    "lng": 18.50651,
+    "name": "Sarnów",
+    "label": "Sarnów, gmina Toszek, powiat gliwicki, województwo śląskie, Polska"
+   },
+   {
+    "lat": 52.27257,
+    "lng": 20.13296,
+    "name": "Sarnów",
+    "label": "Sarnów, gmina Rybno, powiat sochaczewski, województwo mazowieckie, Polska"
+   },
+   {
+    "lat": 51.45978,
+    "lng": 21.761,
+    "name": "Sarnów",
+    "label": "Sarnów, gmina Gniewoszów, powiat kozienicki, województwo mazowieckie, Polska"
+   },
+   {
+    "lat": 50.35614,
+    "lng": 21.54321,
+    "name": "Sarnów",
+    "label": "Sarnów, gmina Tuszów Narodowy, powiat mielecki, województwo podkarpackie, 39-333, Polska"
+   },
+   {
+    "lat": 50.37129,
+    "lng": 19.14867,
+    "name": "Sarnów",
+    "label": "Sarnów, gmina Psary, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-512, Polska"
+   },
+   {
+    "lat": 51.85039,
+    "lng": 19.11965,
+    "name": "Sarnów",
+    "label": "Sarnów, gmina Dalików, powiat poddębicki, województwo łódzkie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:41.460Z"
+ },
+ "v2|Błękitni Sarnów": {
+  "list": [],
+  "at": "2026-12-20T19:47:42.120Z"
+ },
+ "v2|Strzyżowice": {
+  "list": [
+   {
+    "lat": 50.75326,
+    "lng": 21.37866,
+    "name": "Strzyżowice",
+    "label": "Strzyżowice, gmina Opatów, powiat opatowski, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 50.38682,
+    "lng": 19.08269,
+    "name": "Strzyżowice",
+    "label": "Strzyżowice, gmina Psary, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-575, Polska"
+   },
+   {
+    "lat": 51.57032,
+    "lng": 22.012,
+    "name": "Strzyżowice",
+    "label": "Strzyżowice, gmina Żyrzyn, powiat puławski, województwo lubelskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:43.652Z"
+ },
+ "v2|Jedność Strzyżowice": {
+  "list": [],
+  "at": "2026-12-20T19:47:44.804Z"
+ },
+ "v2|Kromołów, Zawiercie": {
+  "list": [
+   {
+    "lat": 50.49227,
+    "lng": 19.49456,
+    "name": "Kromołów",
+    "label": "Kromołów, Zawiercie, powiat zawierciański, województwo śląskie, 42-000, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:45.473Z"
+ },
+ "v2|Zawiercie": {
+  "list": [
+   {
+    "lat": 50.50559,
+    "lng": 19.47171,
+    "name": "Zawiercie",
+    "label": "Zawiercie, powiat zawierciański, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.48442,
+    "lng": 19.43339,
+    "name": "Zawiercie",
+    "label": "Zawiercie, powiat zawierciański, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.60528,
+    "lng": 20.235,
+    "name": "Zwierciadłki",
+    "label": "Zwierciadłki, Potok Wielki, gmina Jędrzejów, powiat jędrzejowski, województwo świętokrzyskie, 28-310, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:46.533Z"
+ },
+ "v2|Sławków": {
+  "list": [
+   {
+    "lat": 50.29189,
+    "lng": 19.34143,
+    "name": "Sławków",
+    "label": "Sławków, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-260, Polska"
+   },
+   {
+    "lat": 50.29845,
+    "lng": 19.38985,
+    "name": "Sławków",
+    "label": "Sławków, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-260, Polska"
+   },
+   {
+    "lat": 51.75842,
+    "lng": 20.45016,
+    "name": "Sławków",
+    "label": "Sławków, gmina Regnów, powiat rawski, województwo łódzkie, 96-232, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:48.095Z"
+ },
+ "v2|Wojkowice": {
+  "list": [
+   {
+    "lat": 50.36529,
+    "lng": 19.03662,
+    "name": "Wojkowice",
+    "label": "Wojkowice, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-580, Polska"
+   },
+   {
+    "lat": 50.36593,
+    "lng": 19.03576,
+    "name": "Wojkowice",
+    "label": "Wojkowice, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-580, Polska"
+   },
+   {
+    "lat": 50.98017,
+    "lng": 17.06865,
+    "name": "Wojkowice",
+    "label": "Wojkowice, gmina Żórawina, powiat wrocławski, województwo dolnośląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:48.753Z"
+ },
+ "v2|Górnik Wojkowice": {
+  "list": [],
+  "at": "2026-12-20T19:47:49.863Z"
+ },
+ "v2|Kazimierz, Sosnowiec": {
+  "list": [
+   {
+    "lat": 50.29333,
+    "lng": 19.23472,
+    "name": "Kazimierz",
+    "label": "Kazimierz, Kazimierz Górniczy, Sosnowiec, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-546, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:51.125Z"
+ },
+ "v2|Słotwina": {
+  "list": [
+   {
+    "lat": 50.8414,
+    "lng": 16.45202,
+    "name": "Słotwina",
+    "label": "Słotwina, gmina Świdnica, powiat świdnicki, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 49.69951,
+    "lng": 19.07709,
+    "name": "Słotwina",
+    "label": "Słotwina, gmina Lipowa, powiat żywiecki, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.405,
+    "lng": 19.38694,
+    "name": "Słotwina",
+    "label": "Słotwina, Niegowonice, gmina Łazy, powiat zawierciański, województwo śląskie, 42-454, Polska"
+   },
+   {
+    "lat": 52.16056,
+    "lng": 14.88111,
+    "name": "Słotwina",
+    "label": "Słotwina, Rzeczyca, gmina Maszewo, powiat krośnieński, województwo lubuskie, 66-614, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:52.110Z"
+ },
+ "v2|Milówka": {
+  "list": [
+   {
+    "lat": 49.55766,
+    "lng": 19.08773,
+    "name": "Milówka",
+    "label": "Milówka, gmina Milówka, powiat żywiecki, województwo śląskie, 34-360, Polska"
+   },
+   {
+    "lat": 49.92022,
+    "lng": 20.79005,
+    "name": "Milówka",
+    "label": "Milówka, gmina Wojnicz, powiat tarnowski, województwo małopolskie, Polska"
+   },
+   {
+    "lat": 49.79389,
+    "lng": 18.88278,
+    "name": "Milówka",
+    "label": "Milówka, Grodziec, gmina Jasienica, powiat bielski, województwo śląskie, 43-386, Polska"
+   },
+   {
+    "lat": 49.56752,
+    "lng": 19.04673,
+    "name": "gmina Milówka",
+    "label": "gmina Milówka, powiat żywiecki, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:53.654Z"
+ },
+ "v2|Podhalanka Milówka": {
+  "list": [],
+  "at": "2026-12-20T19:47:54.269Z"
+ },
+ "v2|Pietrzykowice": {
+  "list": [
+   {
+    "lat": 51.05546,
+    "lng": 16.88276,
+    "name": "Pietrzykowice",
+    "label": "Pietrzykowice, gmina Kąty Wrocławskie, powiat wrocławski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 51.12331,
+    "lng": 17.23307,
+    "name": "Pietrzykowice",
+    "label": "Pietrzykowice, gmina Długołęka, powiat wrocławski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 49.69937,
+    "lng": 19.16082,
+    "name": "Pietrzykowice",
+    "label": "Pietrzykowice, gmina Łodygowice, powiat żywiecki, województwo śląskie, 34-326, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:55.852Z"
+ },
+ "v2|Bory Pietrzykowice": {
+  "list": [],
+  "at": "2026-12-20T19:47:56.548Z"
+ },
+ "v2|Radziechowy-Wieprz": {
+  "list": [],
+  "at": "2026-12-20T19:47:57.750Z"
+ },
+ "v2|Radziechowy": {
+  "list": [
+   {
+    "lat": 49.64735,
+    "lng": 19.14604,
+    "name": "Radziechowy",
+    "label": "Radziechowy, gmina Radziechowy-Wieprz, powiat żywiecki, województwo śląskie, 34-381, Polska"
+   },
+   {
+    "lat": 49.62406,
+    "lng": 19.20521,
+    "name": "gmina Radziechowy-Wieprz",
+    "label": "gmina Radziechowy-Wieprz, powiat żywiecki, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:47:58.780Z"
+ },
+ "v2|Hażlach": {
+  "list": [
+   {
+    "lat": 49.80429,
+    "lng": 18.66452,
+    "name": "Hażlach",
+    "label": "Hażlach, gmina Hażlach, powiat cieszyński, województwo śląskie, 43-419, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:00.271Z"
+ },
+ "v2|Victoria Hażlach": {
+  "list": [],
+  "at": "2026-12-20T19:48:00.974Z"
+ },
+ "v2|Cisiec": {
+  "list": [
+   {
+    "lat": 49.59147,
+    "lng": 19.10488,
+    "name": "Cisiec",
+    "label": "Cisiec, gmina Węgierska Górka, powiat żywiecki, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:02.017Z"
+ },
+ "v2|Maksymilian Cisiec": {
+  "list": [],
+  "at": "2026-12-20T19:48:03.574Z"
+ },
+ "v2|Pogórze": {
+  "list": [
+   {
+    "lat": 49.79941,
+    "lng": 18.83826,
+    "name": "Pogórze",
+    "label": "Pogórze, gmina Skoczów, powiat cieszyński, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.46452,
+    "lng": 17.69445,
+    "name": "Pogórze",
+    "label": "Pogórze, gmina Biała, powiat prudnicki, województwo opolskie, 48-220, Polska"
+   },
+   {
+    "lat": 53.29674,
+    "lng": 16.93517,
+    "name": "Pogórze",
+    "label": "Pogórze, gmina Krajenka, powiat złotowski, województwo wielkopolskie, 77-430, Polska"
+   },
+   {
+    "lat": 54.56639,
+    "lng": 18.48702,
+    "name": "Pogórze",
+    "label": "Pogórze, gmina Kosakowo, powiat pucki, województwo pomorskie, 81-198, Polska"
+   },
+   {
+    "lat": 54.55796,
+    "lng": 18.48131,
+    "name": "Pogórze",
+    "label": "Pogórze, Gdynia, województwo pomorskie, Polska"
+   },
+   {
+    "lat": 54.56072,
+    "lng": 18.48504,
+    "name": "Pogórze",
+    "label": "Pogórze, Gdynia, województwo pomorskie, 81-172, Polska"
+   },
+   {
+    "lat": 51.35001,
+    "lng": 18.77771,
+    "name": "Pogórze",
+    "label": "Pogórze, Szynkielów, gmina Konopnica, powiat wieluński, województwo łódzkie, 98-313, Polska"
+   },
+   {
+    "lat": 49.85028,
+    "lng": 21.66944,
+    "name": "Pogórze",
+    "label": "Pogórze, Kozłówek, gmina Wiśniowa, powiat strzyżowski, województwo podkarpackie, 38-126, Polska"
+   },
+   {
+    "lat": 49.91806,
+    "lng": 19.54,
+    "name": "Pogórze",
+    "label": "Pogórze, Witanowice, gmina Tomice, powiat wadowicki, województwo małopolskie, 34-103, Polska"
+   },
+   {
+    "lat": 50.4858,
+    "lng": 17.68417,
+    "name": "Pogórze",
+    "label": "Pogórze, gmina Biała, powiat prudnicki, województwo opolskie, 48-220, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:04.253Z"
+ },
+ "v2|Wisła": {
+  "list": [
+   {
+    "lat": 49.65236,
+    "lng": 18.87093,
+    "name": "Wisła",
+    "label": "Wisła, powiat cieszyński, województwo śląskie, Polska"
+   },
+   {
+    "lat": 49.63573,
+    "lng": 18.91018,
+    "name": "Wisła",
+    "label": "Wisła, powiat cieszyński, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:05.821Z"
+ },
+ "v2|Strumień": {
+  "list": [
+   {
+    "lat": 49.9172,
+    "lng": 18.76349,
+    "name": "Strumień",
+    "label": "Strumień, gmina Strumień, powiat cieszyński, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.50185,
+    "lng": 22.26566,
+    "name": "Strumień",
+    "label": "Strumień, Wólka Tanewska, gmina Ulanów, powiat niżański, województwo podkarpackie, 37-410, Polska"
+   },
+   {
+    "lat": 49.80444,
+    "lng": 18.66389,
+    "name": "Strumień",
+    "label": "Strumień, Hażlach, gmina Hażlach, powiat cieszyński, województwo śląskie, 43-419, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:06.549Z"
+ },
+ "v2|Wisła Strumień": {
+  "list": [],
+  "at": "2026-12-20T19:48:08.347Z"
+ },
+ "v2|Leśna": {
+  "list": [
+   {
+    "lat": 51.02417,
+    "lng": 15.26361,
+    "name": "Leśna",
+    "label": "Leśna, gmina Leśna, powiat lubański, województwo dolnośląskie, 59-820, Polska"
+   },
+   {
+    "lat": 52.85874,
+    "lng": 23.80249,
+    "name": "Leśna",
+    "label": "Leśna, gmina Narewka, powiat hajnowski, województwo podlaskie, Polska"
+   },
+   {
+    "lat": 51.2325,
+    "lng": 17.59222,
+    "name": "Osada Leśna",
+    "label": "Osada Leśna, gmina Oleśnica, powiat oleśnicki, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 50.83161,
+    "lng": 18.37728,
+    "name": "Leśna",
+    "label": "Leśna, gmina Olesno, powiat oleski, województwo opolskie, 46-300, Polska"
+   },
+   {
+    "lat": 50.41509,
+    "lng": 16.31152,
+    "name": "Leśna",
+    "label": "Leśna, gmina Lewin Kłodzki, powiat kłodzki, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 52.65086,
+    "lng": 21.4597,
+    "name": "Leśna",
+    "label": "Leśna, Leszczydół-Nowiny, gmina Wyszków, powiat wyszkowski, województwo mazowieckie, 07-202, Polska"
+   },
+   {
+    "lat": 49.67239,
+    "lng": 19.13774,
+    "name": "Leśna",
+    "label": "Leśna, gmina Lipowa, powiat żywiecki, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:08.897Z"
+ },
+ "v2|Łękawica": {
+  "list": [
+   {
+    "lat": 52.11354,
+    "lng": 21.65315,
+    "name": "Łękawica",
+    "label": "Łękawica, gmina Siennica, powiat miński, województwo mazowieckie, Polska"
+   },
+   {
+    "lat": 51.71081,
+    "lng": 21.32566,
+    "name": "Łękawica",
+    "label": "Łękawica, gmina Grabów nad Pilicą, powiat kozienicki, województwo mazowieckie, Polska"
+   },
+   {
+    "lat": 49.71979,
+    "lng": 19.26573,
+    "name": "Łękawica",
+    "label": "Łękawica, gmina Łękawica, powiat żywiecki, województwo śląskie, Polska"
+   },
+   {
+    "lat": 49.84052,
+    "lng": 19.58122,
+    "name": "Łękawica",
+    "label": "Łękawica, gmina Stryszów, powiat wadowicki, województwo małopolskie, Polska"
+   },
+   {
+    "lat": 49.97101,
+    "lng": 21.0575,
+    "name": "Łękawica",
+    "label": "Łękawica, gmina Skrzyszów, powiat tarnowski, województwo małopolskie, 33-157, Polska"
+   },
+   {
+    "lat": 51.00111,
+    "lng": 18.675,
+    "name": "Łękawica",
+    "label": "Łękawica, Zajączki Drugie, gmina Krzepice, powiat kłobucki, województwo śląskie, 42-160, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:10.252Z"
+ },
+ "v2|Orzeł Łękawica": {
+  "list": [],
+  "at": "2026-12-20T19:48:11.346Z"
+ },
+ "v2|Ślemień": {
+  "list": [
+   {
+    "lat": 49.71897,
+    "lng": 19.37113,
+    "name": "Ślemień",
+    "label": "Ślemień, gmina Ślemień, powiat żywiecki, województwo śląskie, 32-323, Polska"
+   },
+   {
+    "lat": 49.73469,
+    "lng": 19.39303,
+    "name": "gmina Ślemień",
+    "label": "gmina Ślemień, powiat żywiecki, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:11.987Z"
+ },
+ "v2|Chybie": {
+  "list": [
+   {
+    "lat": 49.8969,
+    "lng": 18.8152,
+    "name": "Chybie",
+    "label": "Chybie, gmina Chybie, powiat cieszyński, województwo śląskie, 43-520, Polska"
+   },
+   {
+    "lat": 49.86806,
+    "lng": 21.2175,
+    "name": "Chybie",
+    "label": "Chybie, Kowalowa, gmina Ryglice, powiat tarnowski, województwo małopolskie, 33-161, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:13.547Z"
+ },
+ "v2|Cukrownik Chybie": {
+  "list": [],
+  "at": "2026-12-20T19:48:14.210Z"
+ },
+ "v2|Dębowiec": {
+  "list": [
+   {
+    "lat": 49.81364,
+    "lng": 18.72035,
+    "name": "Dębowiec",
+    "label": "Dębowiec, gmina Dębowiec, powiat cieszyński, województwo śląskie, Polska"
+   },
+   {
+    "lat": 49.68342,
+    "lng": 21.46053,
+    "name": "Dębowiec",
+    "label": "Dębowiec, gmina Dębowiec, powiat jasielski, województwo podkarpackie, 38-220, Polska"
+   },
+   {
+    "lat": 52.45028,
+    "lng": 18.64167,
+    "name": "Dębowiec",
+    "label": "Dębowiec, gmina Wierzbinek, powiat koniński, województwo wielkopolskie, 62-618, Polska"
+   },
+   {
+    "lat": 54.30083,
+    "lng": 20.23038,
+    "name": "Dębowiec",
+    "label": "Dębowiec, gmina Lelkowo, powiat braniewski, województwo warmińsko-mazurskie, 14-521, Polska"
+   },
+   {
+    "lat": 50.28417,
+    "lng": 17.53511,
+    "name": "Dębowiec",
+    "label": "Dębowiec, gmina Prudnik, powiat prudnicki, województwo opolskie, Polska"
+   },
+   {
+    "lat": 50.39722,
+    "lng": 20.36361,
+    "name": "Dębowiec",
+    "label": "Dębowiec, gmina Działoszyce, powiat pińczowski, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 50.59638,
+    "lng": 17.08366,
+    "name": "Dębowiec",
+    "label": "Dębowiec, gmina Ziębice, powiat ząbkowicki, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 51.38687,
+    "lng": 23.16492,
+    "name": "Dębowiec",
+    "label": "Dębowiec, gmina Urszulin, powiat włodawski, województwo lubelskie, Polska"
+   },
+   {
+    "lat": 50.79868,
+    "lng": 23.33162,
+    "name": "Dębowiec",
+    "label": "Dębowiec, gmina Skierbieszów, powiat zamojski, województwo lubelskie, Polska"
+   },
+   {
+    "lat": 53.58119,
+    "lng": 18.04434,
+    "name": "Dębowiec",
+    "label": "Dębowiec, gmina Cekcyn, powiat tucholski, województwo kujawsko-pomorskie, 89-511, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:15.382Z"
+ },
+ "v2|Strażak Dębowiec": {
+  "list": [],
+  "at": "2026-12-20T19:48:16.395Z"
+ },
+ "v2|Pszczyna": {
+  "list": [
+   {
+    "lat": 49.97781,
+    "lng": 18.94237,
+    "name": "Pszczyna",
+    "label": "Pszczyna, gmina Pszczyna, powiat pszczyński, województwo śląskie, 43-200, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:17.501Z"
+ },
+ "v2|Iskra Pszczyna": {
+  "list": [],
+  "at": "2026-12-20T19:48:18.629Z"
+ },
+ "v2|Wyry": {
+  "list": [
+   {
+    "lat": 50.13487,
+    "lng": 18.8987,
+    "name": "Wyry",
+    "label": "Wyry, gmina Wyry, powiat mikołowski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 43-175, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:19.741Z"
+ },
+ "v2|Fortuna Wyry": {
+  "list": [],
+  "at": "2026-12-20T19:48:20.857Z"
+ },
+ "v2|Rybarzowice": {
+  "list": [
+   {
+    "lat": 50.90256,
+    "lng": 14.90022,
+    "name": "Rybarzowice",
+    "label": "Rybarzowice, gmina Bogatynia, powiat zgorzelecki, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 49.73003,
+    "lng": 19.09586,
+    "name": "Rybarzowice",
+    "label": "Rybarzowice, gmina Buczkowice, powiat bielski, województwo śląskie, 43-378, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:22.073Z"
+ },
+ "v2|Iskra Rybarzowice": {
+  "list": [],
+  "at": "2026-12-20T19:48:23.084Z"
+ },
+ "v2|Wielka": {
+  "list": [],
+  "at": "2026-12-20T19:48:24.314Z"
+ },
+ "v2|Wisła Wielka": {
+  "list": [
+   {
+    "lat": 49.94991,
+    "lng": 18.853,
+    "name": "Wisła Wielka",
+    "label": "Wisła Wielka, gmina Pszczyna, powiat pszczyński, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:25.257Z"
+ },
+ "v2|Bestwinka": {
+  "list": [
+   {
+    "lat": 49.92913,
+    "lng": 19.06638,
+    "name": "Bestwinka",
+    "label": "Bestwinka, gmina Bestwina, powiat bielski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:26.818Z"
+ },
+ "v2|Cielmice, Tychy": {
+  "list": [
+   {
+    "lat": 50.08642,
+    "lng": 19.0287,
+    "name": "Cielmice",
+    "label": "Cielmice, Tychy, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.08892,
+    "lng": 19.01906,
+    "name": "Cielmice",
+    "label": "Cielmice, Tychy, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 43-100, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:27.640Z"
+ },
+ "v2|Tychy": {
+  "list": [
+   {
+    "lat": 50.1265,
+    "lng": 19.00678,
+    "name": "Tychy",
+    "label": "Tychy, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 43-100, Polska"
+   },
+   {
+    "lat": 50.1144,
+    "lng": 18.99659,
+    "name": "Tychy",
+    "label": "Tychy, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 43-100, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:29.051Z"
+ },
+ "v2|Bronów": {
+  "list": [
+   {
+    "lat": 49.87754,
+    "lng": 18.92131,
+    "name": "Bronów",
+    "label": "Bronów, gmina Czechowice-Dziedzice, powiat bielski, województwo śląskie, Polska"
+   },
+   {
+    "lat": 51.96252,
+    "lng": 18.91671,
+    "name": "Bronów",
+    "label": "Bronów, gmina Wartkowice, powiat poddębicki, województwo łódzkie, 99-220, Polska"
+   },
+   {
+    "lat": 51.2405,
+    "lng": 20.19776,
+    "name": "Bronów",
+    "label": "Bronów, gmina Żarnów, powiat opoczyński, województwo łódzkie, Polska"
+   },
+   {
+    "lat": 50.40837,
+    "lng": 20.35453,
+    "name": "Bronów",
+    "label": "Bronów, gmina Działoszyce, powiat pińczowski, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 51.80033,
+    "lng": 17.80287,
+    "name": "Bronów",
+    "label": "Bronów, gmina Pleszew, powiat pleszewski, województwo wielkopolskie, Polska"
+   },
+   {
+    "lat": 51.64943,
+    "lng": 16.66648,
+    "name": "Bronów",
+    "label": "Bronów, gmina Góra, powiat górowski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 50.9284,
+    "lng": 16.21792,
+    "name": "Bronów",
+    "label": "Bronów, gmina Dobromierz, powiat świdnicki, województwo dolnośląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:29.703Z"
+ },
+ "v2|Rotuz Bronów": {
+  "list": [],
+  "at": "2026-12-20T19:48:30.827Z"
+ },
+ "v2|Bojszowy": {
+  "list": [
+   {
+    "lat": 50.05735,
+    "lng": 19.09989,
+    "name": "Bojszowy",
+    "label": "Bojszowy, gmina Bojszowy, powiat bieruńsko-lędziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 43-220, Polska"
+   },
+   {
+    "lat": 50.05424,
+    "lng": 19.10032,
+    "name": "gmina Bojszowy",
+    "label": "gmina Bojszowy, powiat bieruńsko-lędziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 43-220, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:31.904Z"
+ },
+ "v2|Bielsko-Biała": {
+  "list": [
+   {
+    "lat": 49.81208,
+    "lng": 19.0292,
+    "name": "Bielsko-Biała",
+    "label": "Bielsko-Biała, województwo śląskie, Polska"
+   },
+   {
+    "lat": 49.82212,
+    "lng": 19.04489,
+    "name": "Bielsko-Biała",
+    "label": "Bielsko-Biała, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:33.007Z"
+ },
+ "v2|Podbeskidzie Bielsko-Biała": {
+  "list": [],
+  "at": "2026-12-20T19:48:34.561Z"
+ },
+ "v2|Bielsko": {
+  "list": [
+   {
+    "lat": 52.60733,
+    "lng": 15.92284,
+    "name": "Bielsko",
+    "label": "Bielsko, gmina Międzychód, powiat międzychodzki, województwo wielkopolskie, 64-400, Polska"
+   },
+   {
+    "lat": 53.86772,
+    "lng": 17.11951,
+    "name": "Bielsko",
+    "label": "Bielsko, gmina Koczała, powiat człuchowski, województwo pomorskie, Polska"
+   },
+   {
+    "lat": 52.53535,
+    "lng": 18.08316,
+    "name": "Bielsko",
+    "label": "Bielsko, gmina Orchowo, powiat słupecki, województwo wielkopolskie, 62-436, Polska"
+   },
+   {
+    "lat": 51.19453,
+    "lng": 21.96086,
+    "name": "Bielsko",
+    "label": "Bielsko, gmina Karczmiska, powiat opolski, województwo lubelskie, Polska"
+   },
+   {
+    "lat": 52.815,
+    "lng": 16.22833,
+    "name": "Bielsko",
+    "label": "Bielsko, Mężyk, gmina Wieleń, powiat czarnkowsko-trzcianecki, województwo wielkopolskie, 64-735, Polska"
+   },
+   {
+    "lat": 49.81208,
+    "lng": 19.0292,
+    "name": "Bielsko-Biała",
+    "label": "Bielsko-Biała, województwo śląskie, Polska"
+   },
+   {
+    "lat": 49.82212,
+    "lng": 19.04489,
+    "name": "Bielsko-Biała",
+    "label": "Bielsko-Biała, województwo śląskie, Polska"
+   },
+   {
+    "lat": 52.7461,
+    "lng": 23.00439,
+    "name": "powiat bielski",
+    "label": "powiat bielski, województwo podlaskie, Polska"
+   },
+   {
+    "lat": 49.80586,
+    "lng": 18.90928,
+    "name": "powiat bielski",
+    "label": "powiat bielski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:35.299Z"
+ },
+ "v2|Jaroszowice, Tychy": {
+  "list": [
+   {
+    "lat": 50.10819,
+    "lng": 19.06728,
+    "name": "Jaroszowice",
+    "label": "Jaroszowice, Tychy, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.114,
+    "lng": 19.06183,
+    "name": "Jaroszowice",
+    "label": "Jaroszowice, Tychy, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 43-100, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:36.387Z"
+ },
+ "v2|Wilamowice": {
+  "list": [
+   {
+    "lat": 49.91674,
+    "lng": 19.15247,
+    "name": "Wilamowice",
+    "label": "Wilamowice, gmina Wilamowice, powiat bielski, województwo śląskie, 43-330, Polska"
+   },
+   {
+    "lat": 49.79957,
+    "lng": 18.75758,
+    "name": "Wilamowice",
+    "label": "Wilamowice, gmina Skoczów, powiat cieszyński, województwo śląskie, Polska"
+   },
+   {
+    "lat": 52.60128,
+    "lng": 20.28678,
+    "name": "Wilamowice",
+    "label": "Wilamowice, gmina Dzierzążnia, powiat płoński, województwo mazowieckie, Polska"
+   },
+   {
+    "lat": 50.68111,
+    "lng": 16.98889,
+    "name": "Wilamowice",
+    "label": "Wilamowice, gmina Ciepłowody, powiat ząbkowicki, województwo dolnośląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:37.533Z"
+ },
+ "v2|Wilamowiczanka Wilamowice": {
+  "list": [],
+  "at": "2026-12-20T19:48:38.994Z"
+ },
+ "v2|Jaworze": {
+  "list": [
+   {
+    "lat": 49.79248,
+    "lng": 18.94034,
+    "name": "Jaworze",
+    "label": "Jaworze, gmina Jaworze, powiat bielski, województwo śląskie, 43-384, Polska"
+   },
+   {
+    "lat": 53.31664,
+    "lng": 15.69251,
+    "name": "Jaworze",
+    "label": "Jaworze, gmina Kalisz Pomorski, powiat drawski, województwo zachodniopomorskie, 78-540, Polska"
+   },
+   {
+    "lat": 50.95706,
+    "lng": 20.66879,
+    "name": "Jaworze",
+    "label": "Jaworze, gmina Zagnańsk, powiat kielecki, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 53.28291,
+    "lng": 19.03864,
+    "name": "Jaworze",
+    "label": "Jaworze, gmina Ryńsk, powiat wąbrzeski, województwo kujawsko-pomorskie, Polska"
+   },
+   {
+    "lat": 49.56306,
+    "lng": 21.46417,
+    "name": "Jaworze",
+    "label": "Jaworze, gmina Nowy Żmigród, powiat jasielski, województwo podkarpackie, Polska"
+   },
+   {
+    "lat": 49.79683,
+    "lng": 19.78535,
+    "name": "Jaworze",
+    "label": "Jaworze, Harbutowice, gmina Sułkowice, powiat myślenicki, województwo małopolskie, 32-440, Polska"
+   },
+   {
+    "lat": 49.63426,
+    "lng": 20.42999,
+    "name": "Jaworze",
+    "label": "Jaworze, Roztoka, gmina Łukowica, powiat limanowski, województwo małopolskie, 34-606, Polska"
+   },
+   {
+    "lat": 49.66014,
+    "lng": 21.71975,
+    "name": "Jaworze",
+    "label": "Jaworze, Szczepańcowa, gmina Chorkówka, powiat krośnieński, województwo podkarpackie, 38-457, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:39.698Z"
+ },
+ "v2|Czarni Jaworze": {
+  "list": [],
+  "at": "2026-12-20T19:48:40.921Z"
+ },
+ "v2|Bestwina": {
+  "list": [
+   {
+    "lat": 49.89744,
+    "lng": 19.05858,
+    "name": "Bestwina",
+    "label": "Bestwina, gmina Bestwina, powiat bielski, województwo śląskie, 43-512, Polska"
+   },
+   {
+    "lat": 49.91231,
+    "lng": 19.06438,
+    "name": "gmina Bestwina",
+    "label": "gmina Bestwina, powiat bielski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:42.308Z"
+ },
+ "v2|Gol Bieruń": {
+  "list": [],
+  "at": "2026-12-20T19:48:43.061Z"
+ },
+ "v2|Piast Gol Bieruń": {
+  "list": [],
+  "at": "2026-12-20T19:48:44.531Z"
+ },
+ "v2|Bieruń": {
+  "list": [
+   {
+    "lat": 50.08427,
+    "lng": 19.1253,
+    "name": "Bieruń",
+    "label": "Bieruń, powiat bieruńsko-lędziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.09319,
+    "lng": 19.09183,
+    "name": "Bieruń",
+    "label": "Bieruń, powiat bieruńsko-lędziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:45.199Z"
+ },
+ "v2|Łąka": {
+  "list": [
+   {
+    "lat": 50.39156,
+    "lng": 17.21259,
+    "name": "Łąka",
+    "label": "Łąka, gmina Otmuchów, powiat nyski, województwo opolskie, Polska"
+   },
+   {
+    "lat": 49.95617,
+    "lng": 18.90522,
+    "name": "Łąka",
+    "label": "Łąka, gmina Pszczyna, powiat pszczyński, województwo śląskie, 43-241, Polska"
+   },
+   {
+    "lat": 53.53943,
+    "lng": 16.2003,
+    "name": "Łąka",
+    "label": "Łąka, gmina Czaplinek, powiat drawski, województwo zachodniopomorskie, 78-551, Polska"
+   },
+   {
+    "lat": 51.2988,
+    "lng": 15.57047,
+    "name": "Łąka",
+    "label": "Łąka, gmina Bolesławiec, powiat bolesławiecki, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 50.76642,
+    "lng": 18.28809,
+    "name": "Łąka",
+    "label": "Łąka, gmina Zębowice, powiat oleski, województwo opolskie, 46-048, Polska"
+   },
+   {
+    "lat": 50.08632,
+    "lng": 22.09757,
+    "name": "Łąka",
+    "label": "Łąka, gmina Trzebownisko, powiat rzeszowski, województwo podkarpackie, 36-004, Polska"
+   },
+   {
+    "lat": 53.74869,
+    "lng": 14.65593,
+    "name": "Łąka",
+    "label": "Łąka, gmina Stepnica, powiat goleniowski, województwo zachodniopomorskie, 72-111, Polska"
+   },
+   {
+    "lat": 50.46083,
+    "lng": 22.72917,
+    "name": "Łąka",
+    "label": "Łąka, Majdan Nowy, gmina Księżpol, powiat biłgorajski, województwo lubelskie, 23-414, Polska"
+   },
+   {
+    "lat": 50.29667,
+    "lng": 20.01,
+    "name": "Łąka",
+    "label": "Łąka, Czaple Małe, gmina Gołcza, powiat miechowski, województwo małopolskie, Polska"
+   },
+   {
+    "lat": 49.77207,
+    "lng": 22.19787,
+    "name": "Łąka",
+    "label": "Łąka, Nozdrzec, gmina Nozdrzec, powiat brzozowski, województwo podkarpackie, 36-245, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:46.340Z"
+ },
+ "v2|Żelisławice": {
+  "list": [
+   {
+    "lat": 50.81294,
+    "lng": 19.85672,
+    "name": "Żelisławice",
+    "label": "Żelisławice, gmina Secemin, powiat włoszczowski, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 50.51261,
+    "lng": 19.25601,
+    "name": "Żelisławice",
+    "label": "Żelisławice, gmina Siewierz, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-470, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:47.401Z"
+ },
+ "v2|Ostoja Żelisławice": {
+  "list": [],
+  "at": "2026-12-20T19:48:48.639Z"
+ },
+ "v2|Brudzowice": {
+  "list": [
+   {
+    "lat": 50.50511,
+    "lng": 19.18038,
+    "name": "Brudzowice",
+    "label": "Brudzowice, gmina Siewierz, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-470, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:50.090Z"
+ },
+ "v2|Niwy Brudzowice": {
+  "list": [],
+  "at": "2026-12-20T19:48:50.855Z"
+ },
+ "v2|Siemianowice Śląskie": {
+  "list": [
+   {
+    "lat": 50.31214,
+    "lng": 19.01774,
+    "name": "Siemianowice Śląskie",
+    "label": "Siemianowice Śląskie, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.3052,
+    "lng": 19.02756,
+    "name": "Siemianowice Śląskie",
+    "label": "Siemianowice Śląskie, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:51.962Z"
+ },
+ "v2|Siemianowiczanka Siemianowice Śląskie": {
+  "list": [],
+  "at": "2026-12-20T19:48:52.981Z"
+ },
+ "v2|Śląskie": {
+  "list": [
+   {
+    "lat": 50.56874,
+    "lng": 19.2344,
+    "name": "województwo śląskie",
+    "label": "województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:54.495Z"
+ },
+ "v2|Warta Zawiercie": {
+  "list": [],
+  "at": "2026-12-20T19:48:55.206Z"
+ },
+ "v2|Katowice": {
+  "list": [
+   {
+    "lat": 50.21373,
+    "lng": 19.00588,
+    "name": "Katowice",
+    "label": "Katowice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.2599,
+    "lng": 19.02159,
+    "name": "Katowice",
+    "label": "Katowice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:56.400Z"
+ },
+ "v2|Okradzionów, Dąbrowa Górnicza": {
+  "list": [
+   {
+    "lat": 50.33733,
+    "lng": 19.37947,
+    "name": "Okradzionów",
+    "label": "Okradzionów, Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-524, Polska"
+   },
+   {
+    "lat": 50.33635,
+    "lng": 19.36413,
+    "name": "Okradzionów",
+    "label": "Okradzionów, Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:57.829Z"
+ },
+ "v2|Kosztowy, Mysłowice": {
+  "list": [
+   {
+    "lat": 50.18787,
+    "lng": 19.16104,
+    "name": "Kosztowy",
+    "label": "Kosztowy, Mysłowice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-409, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:58.542Z"
+ },
+ "v2|Mysłowice": {
+  "list": [
+   {
+    "lat": 50.20962,
+    "lng": 19.13217,
+    "name": "Mysłowice",
+    "label": "Mysłowice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.24147,
+    "lng": 19.14145,
+    "name": "Mysłowice",
+    "label": "Mysłowice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 53.89302,
+    "lng": 15.63517,
+    "name": "Mysłowice",
+    "label": "Mysłowice, gmina Sławoborze, powiat świdwiński, województwo zachodniopomorskie, 78-314, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:48:59.750Z"
+ },
+ "v2|Ząbkowice, Dąbrowa Górnicza": {
+  "list": [
+   {
+    "lat": 50.37324,
+    "lng": 19.27424,
+    "name": "Ząbkowice",
+    "label": "Ząbkowice, Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-520, Polska"
+   },
+   {
+    "lat": 50.38003,
+    "lng": 19.2635,
+    "name": "Ząbkowice",
+    "label": "Ząbkowice, Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-520, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:00.781Z"
+ },
+ "v2|Śląski Chorzów": {
+  "list": [
+   {
+    "lat": 50.2866,
+    "lng": 18.98746,
+    "name": "Park Śląski",
+    "label": "Park Śląski, Chorzów, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-501, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:02.003Z"
+ },
+ "v2|Stadion Śląski Chorzów": {
+  "list": [],
+  "at": "2026-12-20T19:49:02.927Z"
+ },
+ "v2|Chorzów": {
+  "list": [
+   {
+    "lat": 50.28847,
+    "lng": 18.97038,
+    "name": "Chorzów",
+    "label": "Chorzów, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.29788,
+    "lng": 18.95445,
+    "name": "Chorzów",
+    "label": "Chorzów, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 49.89999,
+    "lng": 22.57169,
+    "name": "Chorzów",
+    "label": "Chorzów, gmina Roźwienica, powiat jarosławski, województwo podkarpackie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:04.163Z"
+ },
+ "v2|Imielin": {
+  "list": [
+   {
+    "lat": 50.14407,
+    "lng": 19.20258,
+    "name": "Imielin",
+    "label": "Imielin, powiat bieruńsko-lędziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-407, Polska"
+   },
+   {
+    "lat": 50.14676,
+    "lng": 19.18547,
+    "name": "Imielin",
+    "label": "Imielin, powiat bieruńsko-lędziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-407, Polska"
+   },
+   {
+    "lat": 52.14805,
+    "lng": 21.04158,
+    "name": "Imielin",
+    "label": "Imielin, Ursynów Centrum, Ursynów, Warszawa, województwo mazowieckie, Polska"
+   },
+   {
+    "lat": 52.0754,
+    "lng": 21.18447,
+    "name": "Imielin",
+    "label": "Imielin, Obory, gmina Konstancin-Jeziorna, powiat piaseczyński, województwo mazowieckie, 05-507, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:05.141Z"
+ },
+ "v2|Pogoń Imielin": {
+  "list": [],
+  "at": "2026-12-20T19:49:06.218Z"
+ },
+ "v2|Wirek, Ruda Śląska": {
+  "list": [
+   {
+    "lat": 50.27161,
+    "lng": 18.86519,
+    "name": "Wirek",
+    "label": "Wirek, Ruda Śląska, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-710, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:07.860Z"
+ },
+ "v2|Ruda Śląska": {
+  "list": [
+   {
+    "lat": 50.2858,
+    "lng": 18.87479,
+    "name": "Ruda Śląska",
+    "label": "Ruda Śląska, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.26987,
+    "lng": 18.86426,
+    "name": "Ruda Śląska",
+    "label": "Ruda Śląska, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:08.527Z"
+ },
+ "v2|Górnik Sosnowiec": {
+  "list": [],
+  "at": "2026-12-20T19:49:09.578Z"
+ },
+ "v2|Rogoźnik": {
+  "list": [
+   {
+    "lat": 49.44421,
+    "lng": 19.94258,
+    "name": "Rogoźnik",
+    "label": "Rogoźnik, gmina Nowy Targ, powiat nowotarski, województwo małopolskie, Polska"
+   },
+   {
+    "lat": 50.38876,
+    "lng": 19.04025,
+    "name": "Rogoźnik",
+    "label": "Rogoźnik, gmina Bobrowniki, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-582, Polska"
+   },
+   {
+    "lat": 51.17049,
+    "lng": 16.33154,
+    "name": "Rogoźnik",
+    "label": "Rogoźnik, gmina Ruja, powiat legnicki, województwo dolnośląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:11.140Z"
+ },
+ "v2|Cyklon Rogoźnik": {
+  "list": [],
+  "at": "2026-12-20T19:49:11.921Z"
+ },
+ "v2|Bielszowice, Ruda Śląska": {
+  "list": [
+   {
+    "lat": 50.26885,
+    "lng": 18.82727,
+    "name": "Bielszowice",
+    "label": "Bielszowice, Ruda Śląska, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-711, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:13.037Z"
+ },
+ "v2|Urania Ruda Śląska": {
+  "list": [],
+  "at": "2026-12-20T19:49:14.545Z"
+ },
+ "v2|Śląska": {
+  "list": [],
+  "at": "2026-12-20T19:49:15.284Z"
+ },
+ "v2|Żory": {
+  "list": [
+   {
+    "lat": 50.03889,
+    "lng": 18.68061,
+    "name": "Żory",
+    "label": "Żory, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.0455,
+    "lng": 18.69435,
+    "name": "Żory",
+    "label": "Żory, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:16.685Z"
+ },
+ "v2|Sparta Żory": {
+  "list": [],
+  "at": "2026-12-20T19:49:17.342Z"
+ },
+ "v2|Racibórz": {
+  "list": [
+   {
+    "lat": 50.09053,
+    "lng": 18.21515,
+    "name": "Racibórz",
+    "label": "Racibórz, powiat raciborski, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.09173,
+    "lng": 18.21968,
+    "name": "Racibórz",
+    "label": "Racibórz, powiat raciborski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:18.497Z"
+ },
+ "v2|Unia Racibórz": {
+  "list": [],
+  "at": "2026-12-20T19:49:19.988Z"
+ },
+ "v2|Turza Śląska": {
+  "list": [
+   {
+    "lat": 49.97372,
+    "lng": 18.446,
+    "name": "Turza Śląska",
+    "label": "Turza Śląska, gmina Gorzyce, powiat wodzisławski, województwo śląskie, 44-351, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:21.094Z"
+ },
+ "v2|Unia Turza Śląska": {
+  "list": [],
+  "at": "2026-12-20T19:49:22.252Z"
+ },
+ "v2|Gorzyce": {
+  "list": [
+   {
+    "lat": 49.95871,
+    "lng": 18.39622,
+    "name": "Gorzyce",
+    "label": "Gorzyce, gmina Gorzyce, powiat wodzisławski, województwo śląskie, Polska"
+   },
+   {
+    "lat": 52.88187,
+    "lng": 17.58358,
+    "name": "Gorzyce",
+    "label": "Gorzyce, gmina Żnin, powiat żniński, województwo kujawsko-pomorskie, 88-405, Polska"
+   },
+   {
+    "lat": 50.66828,
+    "lng": 21.83695,
+    "name": "Gorzyce",
+    "label": "Gorzyce, gmina Gorzyce, powiat tarnobrzeski, województwo podkarpackie, 39-432, Polska"
+   },
+   {
+    "lat": 50.18536,
+    "lng": 20.85689,
+    "name": "Gorzyce",
+    "label": "Gorzyce, gmina Żabno, powiat tarnowski, województwo małopolskie, Polska"
+   },
+   {
+    "lat": 50.13266,
+    "lng": 22.58231,
+    "name": "Gorzyce",
+    "label": "Gorzyce, gmina Tryńcza, powiat przeworski, województwo podkarpackie, Polska"
+   },
+   {
+    "lat": 52.09908,
+    "lng": 16.76971,
+    "name": "Gorzyce",
+    "label": "Gorzyce, gmina Czempiń, powiat kościański, województwo wielkopolskie, 64-020, Polska"
+   },
+   {
+    "lat": 49.63372,
+    "lng": 21.5266,
+    "name": "Gorzyce",
+    "label": "Gorzyce, gmina Nowy Żmigród, powiat jasielski, województwo podkarpackie, Polska"
+   },
+   {
+    "lat": 52.21212,
+    "lng": 17.57049,
+    "name": "Gorzyce",
+    "label": "Gorzyce, gmina Miłosław, powiat wrzesiński, województwo wielkopolskie, 62-320, Polska"
+   },
+   {
+    "lat": 50.96552,
+    "lng": 16.83243,
+    "name": "Górzyce",
+    "label": "Górzyce, gmina Kąty Wrocławskie, powiat wrocławski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 52.02278,
+    "lng": 17.74389,
+    "name": "Gorzyce",
+    "label": "Gorzyce, Grab, gmina Czermin, powiat pleszewski, województwo wielkopolskie, 63-308, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:22.890Z"
+ },
+ "v2|Czarni Gorzyce": {
+  "list": [],
+  "at": "2026-12-20T19:49:24.109Z"
+ },
+ "v2|Rogów": {
+  "list": [
+   {
+    "lat": 51.20395,
+    "lng": 20.43878,
+    "name": "Rogów",
+    "label": "Rogów, gmina Końskie, powiat konecki, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 52.40955,
+    "lng": 22.34482,
+    "name": "Rogów",
+    "label": "Rogów, gmina Repki, powiat sokołowski, województwo mazowieckie, 08-307, Polska"
+   },
+   {
+    "lat": 50.63412,
+    "lng": 17.23862,
+    "name": "Rogów",
+    "label": "Rogów, gmina Grodków, powiat brzeski, województwo opolskie, Polska"
+   },
+   {
+    "lat": 49.98627,
+    "lng": 18.34855,
+    "name": "Rogów",
+    "label": "Rogów, gmina Gorzyce, powiat wodzisławski, województwo śląskie, Polska"
+   },
+   {
+    "lat": 51.99035,
+    "lng": 18.57525,
+    "name": "Rogów",
+    "label": "Rogów, gmina Przykona, powiat turecki, województwo wielkopolskie, 62-731, Polska"
+   },
+   {
+    "lat": 51.16389,
+    "lng": 19.65444,
+    "name": "Rogów",
+    "label": "Rogów, Góry Rdułtowskie, gmina Gorzkowice, powiat piotrkowski, województwo łódzkie, 97-350, Polska"
+   },
+   {
+    "lat": 52.03034,
+    "lng": 18.9718,
+    "name": "Rogów",
+    "label": "Rogów, gmina Świnice Warckie, powiat łęczycki, województwo łódzkie, 99-140, Polska"
+   },
+   {
+    "lat": 51.81563,
+    "lng": 19.88768,
+    "name": "Rogów",
+    "label": "Rogów, gmina Rogów, powiat brzeziński, województwo łódzkie, Polska"
+   },
+   {
+    "lat": 51.25824,
+    "lng": 21.95254,
+    "name": "Rogów",
+    "label": "Rogów, gmina Wilków, powiat opolski, województwo lubelskie, Polska"
+   },
+   {
+    "lat": 50.22567,
+    "lng": 20.69731,
+    "name": "Rogów",
+    "label": "Rogów, gmina Opatowiec, powiat kazimierski, województwo świętokrzyskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:25.094Z"
+ },
+ "v2|Przyszłość Rogów": {
+  "list": [],
+  "at": "2026-12-20T19:49:26.654Z"
+ },
+ "v2|Radlin": {
+  "list": [
+   {
+    "lat": 50.04099,
+    "lng": 18.46466,
+    "name": "Radlin",
+    "label": "Radlin, powiat wodzisławski, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.0487,
+    "lng": 18.47915,
+    "name": "Radlin",
+    "label": "Radlin, powiat wodzisławski, województwo śląskie, Polska"
+   },
+   {
+    "lat": 52.03307,
+    "lng": 17.49936,
+    "name": "Radlin",
+    "label": "Radlin, gmina Jarocin, powiat jarociński, województwo wielkopolskie, 63-200, Polska"
+   },
+   {
+    "lat": 51.06389,
+    "lng": 22.19528,
+    "name": "Radlin",
+    "label": "Radlin, gmina Chodel, powiat opolski, województwo lubelskie, Polska"
+   },
+   {
+    "lat": 50.86144,
+    "lng": 20.75662,
+    "name": "Radlin",
+    "label": "Radlin, gmina Górno, powiat kielecki, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 52.10132,
+    "lng": 15.59528,
+    "name": "Radlin",
+    "label": "Radlin, Brzezie k. Sulechowa, gmina Sulechów, powiat zielonogórski, województwo lubuskie, 66-100, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:27.740Z"
+ },
+ "v2|Górnik Radlin": {
+  "list": [],
+  "at": "2026-12-20T19:49:28.543Z"
+ },
+ "v2|Stanowice": {
+  "list": [
+   {
+    "lat": 50.96544,
+    "lng": 17.26106,
+    "name": "Stanowice",
+    "label": "Stanowice, gmina Oława, powiat oławski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 50.13035,
+    "lng": 18.67367,
+    "name": "Stanowice",
+    "label": "Stanowice, gmina Czerwionka-Leszczyny, powiat rybnicki, województwo śląskie, 44-237, Polska"
+   },
+   {
+    "lat": 50.93234,
+    "lng": 16.37397,
+    "name": "Stanowice",
+    "label": "Stanowice, gmina Strzegom, powiat świdnicki, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 52.72102,
+    "lng": 15.05179,
+    "name": "Stanowice",
+    "label": "Stanowice, gmina Bogdaniec, powiat gorzowski, województwo lubuskie, 66-450, Polska"
+   },
+   {
+    "lat": 51.56972,
+    "lng": 16.6,
+    "name": "Stanowice",
+    "label": "Stanowice, Daszów, gmina Jemielno, powiat górowski, województwo dolnośląskie, 56-210, Polska"
+   },
+   {
+    "lat": 50.1279,
+    "lng": 18.67447,
+    "name": "Stanowice",
+    "label": "Stanowice, gmina Czerwionka-Leszczyny, powiat rybnicki, województwo śląskie, 44-237, Polska"
+   },
+   {
+    "lat": 51.5684,
+    "lng": 16.59915,
+    "name": "Stanowice",
+    "label": "Stanowice, Daszów, gmina Jemielno, powiat górowski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 50.18108,
+    "lng": 18.81424,
+    "name": "Stanowice",
+    "label": "Stanowice, Bujaków, Mikołów, powiat mikołowski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 43-196, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:29.634Z"
+ },
+ "v2|Ruch Stanowice": {
+  "list": [],
+  "at": "2026-12-20T19:49:30.611Z"
+ },
+ "v2|Chwałęcice, Rybnik": {
+  "list": [
+   {
+    "lat": 50.13393,
+    "lng": 18.48675,
+    "name": "Chwałęcice",
+    "label": "Chwałęcice, Rybnik, województwo śląskie, 44-292, Polska"
+   },
+   {
+    "lat": 50.13659,
+    "lng": 18.47929,
+    "name": "Chwałęcice",
+    "label": "Chwałęcice, Rybnik, województwo śląskie, 44-292, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:31.749Z"
+ },
+ "v2|Rybnik": {
+  "list": [
+   {
+    "lat": 50.09558,
+    "lng": 18.54199,
+    "name": "Rybnik",
+    "label": "Rybnik, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.11057,
+    "lng": 18.55319,
+    "name": "Rybnik",
+    "label": "Rybnik, województwo śląskie, Polska"
+   },
+   {
+    "lat": 52.15028,
+    "lng": 18.98648,
+    "name": "Rybnik",
+    "label": "Rybnik, gmina Grabów, powiat łęczycki, województwo łódzkie, 99-150, Polska"
+   },
+   {
+    "lat": 54.53559,
+    "lng": 17.81627,
+    "name": "Rybnik",
+    "label": "Rybnik, Lubowidz, gmina Nowa Wieś Lęborska, powiat lęborski, województwo pomorskie, 84-353, Polska"
+   },
+   {
+    "lat": 51.47306,
+    "lng": 18.58306,
+    "name": "Rybnik",
+    "label": "Rybnik, gmina Brzeźnio, powiat sieradzki, województwo łódzkie, 98-275, Polska"
+   },
+   {
+    "lat": 54.08833,
+    "lng": 21.44889,
+    "name": "Rybniki",
+    "label": "Rybniki, Czerniki, gmina Kętrzyn, powiat kętrzyński, województwo warmińsko-mazurskie, 11-400, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:32.909Z"
+ },
+ "v2|Lubomia": {
+  "list": [
+   {
+    "lat": 50.04023,
+    "lng": 18.30864,
+    "name": "Lubomia",
+    "label": "Lubomia, gmina Lubomia, powiat wodzisławski, województwo śląskie, 44-360, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:34.388Z"
+ },
+ "v2|Silesia Lubomia": {
+  "list": [
+   {
+    "lat": 50.04023,
+    "lng": 18.30864,
+    "name": "Lubomia",
+    "label": "Lubomia, gmina Lubomia, powiat wodzisławski, województwo śląskie, 44-360, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:35.109Z"
+ },
+ "v2|Krzyżanowice": {
+  "list": [
+   {
+    "lat": 51.19646,
+    "lng": 21.22812,
+    "name": "Krzyżanowice",
+    "label": "Krzyżanowice, gmina Iłża, powiat radomski, województwo mazowieckie, 27-103, Polska"
+   },
+   {
+    "lat": 50.00763,
+    "lng": 20.44066,
+    "name": "Krzyżanowice",
+    "label": "Krzyżanowice, gmina Bochnia, powiat bocheński, województwo małopolskie, Polska"
+   },
+   {
+    "lat": 49.98273,
+    "lng": 18.26841,
+    "name": "Krzyżanowice",
+    "label": "Krzyżanowice, gmina Krzyżanowice, powiat raciborski, województwo śląskie, 47-450, Polska"
+   },
+   {
+    "lat": 51.07085,
+    "lng": 18.42931,
+    "name": "Krzyżanowice",
+    "label": "Krzyżanowice, gmina Gorzów Śląski, powiat oleski, województwo opolskie, 46-310, Polska"
+   },
+   {
+    "lat": 51.17581,
+    "lng": 17.05033,
+    "name": "Krzyżanowice",
+    "label": "Krzyżanowice, gmina Wisznia Mała, powiat trzebnicki, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 49.98385,
+    "lng": 18.25567,
+    "name": "gmina Krzyżanowice",
+    "label": "gmina Krzyżanowice, powiat raciborski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:36.641Z"
+ },
+ "v2|Czyżowice": {
+  "list": [
+   {
+    "lat": 49.98,
+    "lng": 18.41077,
+    "name": "Czyżowice",
+    "label": "Czyżowice, gmina Gorzyce, powiat wodzisławski, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.36429,
+    "lng": 17.58436,
+    "name": "Czyżowice",
+    "label": "Czyżowice, gmina Prudnik, powiat prudnicki, województwo opolskie, Polska"
+   },
+   {
+    "lat": 50.26422,
+    "lng": 20.61793,
+    "name": "Czyżowice",
+    "label": "Czyżowice, gmina Bejsce, powiat kazimierski, województwo świętokrzyskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:37.425Z"
+ },
+ "v2|Naprzód Czyżowice": {
+  "list": [],
+  "at": "2026-12-20T19:49:38.816Z"
+ },
+ "v2|Nędza": {
+  "list": [
+   {
+    "lat": 50.16033,
+    "lng": 18.31077,
+    "name": "Nędza",
+    "label": "Nędza, gmina Nędza, powiat raciborski, województwo śląskie, 47-440, Polska"
+   },
+   {
+    "lat": 51.13734,
+    "lng": 18.33132,
+    "name": "Nędza",
+    "label": "Nędza, gmina Gorzów Śląski, powiat oleski, województwo opolskie, 98-432, Polska"
+   },
+   {
+    "lat": 49.87455,
+    "lng": 18.82352,
+    "name": "Nędza",
+    "label": "Nędza, Zaborze, gmina Chybie, powiat cieszyński, województwo śląskie, 43-520, Polska"
+   },
+   {
+    "lat": 49.99625,
+    "lng": 18.56729,
+    "name": "Nędza",
+    "label": "Nędza, Połomia, gmina Mszana, powiat wodzisławski, województwo śląskie, 44-323, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:39.539Z"
+ },
+ "v2|Chałupki": {
+  "list": [
+   {
+    "lat": 49.92514,
+    "lng": 18.31792,
+    "name": "Chałupki",
+    "label": "Chałupki, gmina Krzyżanowice, powiat raciborski, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.49222,
+    "lng": 20.80778,
+    "name": "Chałupki",
+    "label": "Chałupki, Widuchowa, gmina Busko-Zdrój, powiat buski, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 50.50923,
+    "lng": 20.79807,
+    "name": "Chałupki",
+    "label": "Chałupki, Kotki, gmina Busko-Zdrój, powiat buski, województwo świętokrzyskie, 28-100, Polska"
+   },
+   {
+    "lat": 51.5697,
+    "lng": 18.80408,
+    "name": "Chałupki",
+    "label": "Chałupki, gmina Sieradz, powiat sieradzki, województwo łódzkie, 98-200, Polska"
+   },
+   {
+    "lat": 50.70036,
+    "lng": 20.60058,
+    "name": "Chałupki",
+    "label": "Chałupki, gmina Morawica, powiat kielecki, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 50.62228,
+    "lng": 19.8627,
+    "name": "Chałupki",
+    "label": "Chałupki, gmina Szczekociny, powiat zawierciański, województwo śląskie, 42-445, Polska"
+   },
+   {
+    "lat": 50.48879,
+    "lng": 16.99604,
+    "name": "Chałupki",
+    "label": "Chałupki, gmina Kamieniec Ząbkowicki, powiat ząbkowicki, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 50.05472,
+    "lng": 19.77583,
+    "name": "Chałupki",
+    "label": "Chałupki, Cholerzyn, gmina Liszki, powiat krakowski, województwo małopolskie, 32-060, Polska"
+   },
+   {
+    "lat": 49.70944,
+    "lng": 20.14222,
+    "name": "Chałupki",
+    "label": "Chałupki, Kasina Wielka, gmina Mszana Dolna, powiat limanowski, województwo małopolskie, 34-741, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:40.628Z"
+ },
+ "v2|Kolejarz Chałupki": {
+  "list": [],
+  "at": "2026-12-20T19:49:41.855Z"
+ },
+ "v2|Krzanowice": {
+  "list": [
+   {
+    "lat": 50.01793,
+    "lng": 18.12162,
+    "name": "Krzanowice",
+    "label": "Krzanowice, gmina Krzanowice, powiat raciborski, województwo śląskie, 47-470, Polska"
+   },
+   {
+    "lat": 50.7095,
+    "lng": 17.92555,
+    "name": "Krzanowice",
+    "label": "Krzanowice, Opole, województwo opolskie, Polska"
+   },
+   {
+    "lat": 50.01523,
+    "lng": 18.13339,
+    "name": "Krzanowice",
+    "label": "Krzanowice, gmina Krzanowice, powiat raciborski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:43.243Z"
+ },
+ "v2|Borucin": {
+  "list": [
+   {
+    "lat": 53.96367,
+    "lng": 14.82936,
+    "name": "Borucin",
+    "label": "Borucin, gmina Kamień Pomorski, powiat kamieński, województwo zachodniopomorskie, 72-400, Polska"
+   },
+   {
+    "lat": 51.80961,
+    "lng": 17.82131,
+    "name": "Borucin",
+    "label": "Borucin, gmina Pleszew, powiat pleszewski, województwo wielkopolskie, Polska"
+   },
+   {
+    "lat": 52.59562,
+    "lng": 18.72797,
+    "name": "Borucin",
+    "label": "Borucin, gmina Osięciny, powiat radziejowski, województwo kujawsko-pomorskie, 88-220, Polska"
+   },
+   {
+    "lat": 50.00954,
+    "lng": 18.15778,
+    "name": "Borucin",
+    "label": "Borucin, gmina Krzanowice, powiat raciborski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:44.365Z"
+ },
+ "v2|Naprzód Borucin": {
+  "list": [],
+  "at": "2026-12-20T19:49:45.088Z"
+ },
+ "v2|Gaszowice": {
+  "list": [
+   {
+    "lat": 50.10711,
+    "lng": 18.4272,
+    "name": "Gaszowice",
+    "label": "Gaszowice, gmina Gaszowice, powiat rybnicki, województwo śląskie, Polska"
+   },
+   {
+    "lat": 51.25939,
+    "lng": 17.58285,
+    "name": "Gaszowice",
+    "label": "Gaszowice, gmina Syców, powiat oleśnicki, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 50.09643,
+    "lng": 18.42309,
+    "name": "gmina Gaszowice",
+    "label": "gmina Gaszowice, powiat rybnicki, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:46.319Z"
+ },
+ "v2|Dąb Gaszowice": {
+  "list": [],
+  "at": "2026-12-20T19:49:47.271Z"
+ },
+ "v2|Kamieńskie Młyny": {
+  "list": [
+   {
+    "lat": 50.64175,
+    "lng": 19.01868,
+    "name": "Kamieńskie Młyny",
+    "label": "Kamieńskie Młyny, gmina Woźniki, powiat lubliniecki, województwo śląskie, 42-287, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:48.394Z"
+ },
+ "v2|Warta Kamieńskie Młyny": {
+  "list": [],
+  "at": "2026-12-20T19:49:49.607Z"
+ },
+ "v2|Młyny": {
+  "list": [
+   {
+    "lat": 50.55098,
+    "lng": 20.72407,
+    "name": "Młyny",
+    "label": "Młyny, gmina Busko-Zdrój, powiat buski, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 51.05179,
+    "lng": 18.59882,
+    "name": "Młyny",
+    "label": "Młyny, gmina Rudniki, powiat oleski, województwo opolskie, 46-325, Polska"
+   },
+   {
+    "lat": 53.2004,
+    "lng": 14.85786,
+    "name": "Młyny",
+    "label": "Młyny, gmina Pyrzyce, powiat pyrzycki, województwo zachodniopomorskie, 74-200, Polska"
+   },
+   {
+    "lat": 49.97825,
+    "lng": 23.04724,
+    "name": "Młyny",
+    "label": "Młyny, gmina Radymno, powiat jarosławski, województwo podkarpackie, Polska"
+   },
+   {
+    "lat": 52.60269,
+    "lng": 18.21396,
+    "name": "Młyny",
+    "label": "Młyny, gmina Strzelno, powiat mogileński, województwo kujawsko-pomorskie, 88-320, Polska"
+   },
+   {
+    "lat": 50.34429,
+    "lng": 19.65187,
+    "name": "Młyny",
+    "label": "Młyny, Kolbark, gmina Klucze, powiat olkuski, województwo małopolskie, 32-313, Polska"
+   },
+   {
+    "lat": 49.98818,
+    "lng": 20.96462,
+    "name": "Młyny",
+    "label": "Młyny, Tarnowiec, gmina Tarnów, powiat tarnowski, województwo małopolskie, 33-110, Polska"
+   },
+   {
+    "lat": 49.64667,
+    "lng": 22.75694,
+    "name": "Młyny",
+    "label": "Młyny, Nowe Sady, gmina Fredropol, powiat przemyski, województwo podkarpackie, 37-743, Polska"
+   },
+   {
+    "lat": 50.52451,
+    "lng": 19.59883,
+    "name": "Młyny",
+    "label": "Młyny, Siamoszyce, gmina Kroczyce, powiat zawierciański, województwo śląskie, 42-425, Polska"
+   },
+   {
+    "lat": 50.59486,
+    "lng": 19.58015,
+    "name": "Młyny",
+    "label": "Młyny, Dzibice, gmina Kroczyce, powiat zawierciański, województwo śląskie, 42-425, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:51.047Z"
+ },
+ "v2|Częstochowa": {
+  "list": [
+   {
+    "lat": 50.81205,
+    "lng": 19.11321,
+    "name": "Częstochowa",
+    "label": "Częstochowa, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.809,
+    "lng": 19.12441,
+    "name": "Częstochowa",
+    "label": "Częstochowa, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:52.121Z"
+ },
+ "v2|Skra Częstochowa": {
+  "list": [],
+  "at": "2026-12-20T19:49:52.904Z"
+ },
+ "v2|Kłobuck": {
+  "list": [
+   {
+    "lat": 50.90255,
+    "lng": 18.93716,
+    "name": "Kłobuck",
+    "label": "Kłobuck, gmina Kłobuck, powiat kłobucki, województwo śląskie, 42-100, Polska"
+   },
+   {
+    "lat": 50.93282,
+    "lng": 18.86566,
+    "name": "powiat kłobucki",
+    "label": "powiat kłobucki, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:53.897Z"
+ },
+ "v2|Znicz Kłobuck": {
+  "list": [],
+  "at": "2026-12-20T19:49:54.974Z"
+ },
+ "v2|Myszków": {
+  "list": [
+   {
+    "lat": 50.57365,
+    "lng": 19.32194,
+    "name": "Myszków",
+    "label": "Myszków, powiat myszkowski, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.56467,
+    "lng": 19.32486,
+    "name": "Myszków",
+    "label": "Myszków, powiat myszkowski, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.60553,
+    "lng": 19.29475,
+    "name": "powiat myszkowski",
+    "label": "powiat myszkowski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:56.145Z"
+ },
+ "v2|Stradom Częstochowa": {
+  "list": [
+   {
+    "lat": 50.78563,
+    "lng": 19.08596,
+    "name": "Stradom",
+    "label": "Stradom, Częstochowa, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:57.215Z"
+ },
+ "v2|Poraj": {
+  "list": [
+   {
+    "lat": 51.28366,
+    "lng": 19.53352,
+    "name": "Poraj",
+    "label": "Poraj, gmina Wola Krzysztoporska, powiat piotrkowski, województwo łódzkie, 97-371, Polska"
+   },
+   {
+    "lat": 50.67956,
+    "lng": 19.21346,
+    "name": "Poraj",
+    "label": "Poraj, gmina Poraj, powiat myszkowski, województwo śląskie, 42-360, Polska"
+   },
+   {
+    "lat": 54.65771,
+    "lng": 17.58976,
+    "name": "Poraj",
+    "label": "Poraj, gmina Wicko, powiat lęborski, województwo pomorskie, 84-352, Polska"
+   },
+   {
+    "lat": 50.89814,
+    "lng": 23.99832,
+    "name": "Poraj",
+    "label": "Poraj, gmina Horodło, powiat hrubieszowski, województwo lubelskie, Polska"
+   },
+   {
+    "lat": 49.63063,
+    "lng": 21.58971,
+    "name": "Poraj",
+    "label": "Poraj, gmina Chorkówka, powiat krośnieński, województwo podkarpackie, Polska"
+   },
+   {
+    "lat": 51.01341,
+    "lng": 21.61472,
+    "name": "Poraj",
+    "label": "Poraj, Pętkowice, gmina Bałtów, powiat ostrowiecki, województwo świętokrzyskie, 27-423, Polska"
+   },
+   {
+    "lat": 51.25312,
+    "lng": 20.25062,
+    "name": "Poraj",
+    "label": "Poraj, Sworzyce, gmina Końskie, powiat konecki, województwo świętokrzyskie, 26-200, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:49:58.480Z"
+ },
+ "v2|Warta Poraj": {
+  "list": [],
+  "at": "2026-12-20T19:49:59.523Z"
+ },
+ "v2|Boronów": {
+  "list": [
+   {
+    "lat": 50.67386,
+    "lng": 18.90383,
+    "name": "Boronów",
+    "label": "Boronów, gmina Boronów, powiat lubliniecki, województwo śląskie, 42-283, Polska"
+   },
+   {
+    "lat": 50.68028,
+    "lng": 18.92288,
+    "name": "gmina Boronów",
+    "label": "gmina Boronów, powiat lubliniecki, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:00.525Z"
+ },
+ "v2|Jedność Boronów": {
+  "list": [],
+  "at": "2026-12-20T19:50:01.707Z"
+ },
+ "v2|Kościelec": {
+  "list": [
+   {
+    "lat": 52.17427,
+    "lng": 18.56979,
+    "name": "Kościelec",
+    "label": "Kościelec, gmina Kościelec, powiat kolski, województwo wielkopolskie, 62-604, Polska"
+   },
+   {
+    "lat": 50.19714,
+    "lng": 20.39677,
+    "name": "Kościelec",
+    "label": "Kościelec, gmina Proszowice, powiat proszowicki, województwo małopolskie, 32-123, Polska"
+   },
+   {
+    "lat": 51.90668,
+    "lng": 18.21133,
+    "name": "Kościelec",
+    "label": "Kościelec, gmina Mycielin, powiat kaliski, województwo wielkopolskie, 62-831, Polska"
+   },
+   {
+    "lat": 50.91313,
+    "lng": 21.36225,
+    "name": "Kościelec",
+    "label": "Kościelec, Szewna, gmina Bodzechów, powiat ostrowiecki, województwo świętokrzyskie, 27-400, Polska"
+   },
+   {
+    "lat": 52.79222,
+    "lng": 18.15819,
+    "name": "Kościelec",
+    "label": "Kościelec, gmina Pakość, powiat inowrocławski, województwo kujawsko-pomorskie, 88-170, Polska"
+   },
+   {
+    "lat": 53.99074,
+    "lng": 19.22702,
+    "name": "Kościelec",
+    "label": "Kościelec, Bukowo, gmina Stary Targ, powiat sztumski, województwo pomorskie, 82-410, Polska"
+   },
+   {
+    "lat": 51.14856,
+    "lng": 16.13781,
+    "name": "Kościelec",
+    "label": "Kościelec, gmina Krotoszyce, powiat legnicki, województwo dolnośląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:02.812Z"
+ },
+ "v2|Lotnik Kościelec": {
+  "list": [],
+  "at": "2026-12-20T19:50:03.888Z"
+ },
+ "v2|Lubliniec": {
+  "list": [
+   {
+    "lat": 50.66902,
+    "lng": 18.68256,
+    "name": "Lubliniec",
+    "label": "Lubliniec, powiat lubliniecki, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.64322,
+    "lng": 18.68606,
+    "name": "Lubliniec",
+    "label": "Lubliniec, powiat lubliniecki, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:04.961Z"
+ },
+ "v2|Sparta Lubliniec": {
+  "list": [],
+  "at": "2026-12-20T19:50:06.037Z"
+ },
+ "v2|Lgota Mała": {
+  "list": [
+   {
+    "lat": 50.98438,
+    "lng": 19.33658,
+    "name": "Lgota Mała",
+    "label": "Lgota Mała, gmina Kruszyna, powiat częstochowski, województwo śląskie, 42-282, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:07.303Z"
+ },
+ "v2|Płomień Lgota Mała": {
+  "list": [],
+  "at": "2026-12-20T19:50:08.270Z"
+ },
+ "v2|Mała": {
+  "list": [
+   {
+    "lat": 49.96443,
+    "lng": 21.50488,
+    "name": "Mała",
+    "label": "Mała, gmina Ropczyce, powiat ropczycko-sędziszowski, województwo podkarpackie, 39-107, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:09.675Z"
+ },
+ "v2|Kalety": {
+  "list": [
+   {
+    "lat": 50.56363,
+    "lng": 18.88575,
+    "name": "Kalety",
+    "label": "Kalety, powiat tarnogórski, województwo śląskie, 42-660, Polska"
+   },
+   {
+    "lat": 50.56866,
+    "lng": 18.93614,
+    "name": "Kalety",
+    "label": "Kalety, powiat tarnogórski, województwo śląskie, 42-660, Polska"
+   },
+   {
+    "lat": 49.70939,
+    "lng": 20.00911,
+    "name": "Kalety",
+    "label": "Kalety, Klimkówka, Kasinka Mała, gmina Mszana Dolna, powiat limanowski, województwo małopolskie, 34-734, Polska"
+   },
+   {
+    "lat": 51.42611,
+    "lng": 18.29861,
+    "name": "Kalety",
+    "label": "Kalety, gmina Galewice, powiat wieruszowski, województwo łódzkie, 98-405, Polska"
+   },
+   {
+    "lat": 49.72329,
+    "lng": 20.14215,
+    "name": "Kalety",
+    "label": "Kalety, Kasina Wielka, gmina Mszana Dolna, powiat limanowski, województwo małopolskie, 34-741, Polska"
+   },
+   {
+    "lat": 49.72778,
+    "lng": 20.21583,
+    "name": "Kalety",
+    "label": "Kalety, Porąbka, gmina Dobra, powiat limanowski, województwo małopolskie, 34-642, Polska"
+   },
+   {
+    "lat": 49.39307,
+    "lng": 19.87693,
+    "name": "Kalety",
+    "label": "Kalety, Ciche, gmina Czarny Dunajec, powiat nowotarski, województwo małopolskie, 34-407, Polska"
+   },
+   {
+    "lat": 51.42542,
+    "lng": 18.30926,
+    "name": "Kalety",
+    "label": "Kalety, gmina Galewice, powiat wieruszowski, województwo łódzkie, 98-405, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:10.622Z"
+ },
+ "v2|Unia Kalety": {
+  "list": [],
+  "at": "2026-12-20T19:50:12.044Z"
+ },
+ "v2|Panki": {
+  "list": [
+   {
+    "lat": 50.88296,
+    "lng": 18.7455,
+    "name": "Panki",
+    "label": "Panki, gmina Panki, powiat kłobucki, województwo śląskie, 42-140, Polska"
+   },
+   {
+    "lat": 49.71524,
+    "lng": 19.52301,
+    "name": "Panki",
+    "label": "Panki, Stryszawa, gmina Stryszawa, powiat suski, województwo małopolskie, 34-205, Polska"
+   },
+   {
+    "lat": 52.92433,
+    "lng": 23.15919,
+    "name": "Pańki",
+    "label": "Pańki, gmina Juchnowiec Kościelny, powiat białostocki, województwo podlaskie, Polska"
+   },
+   {
+    "lat": 53.12912,
+    "lng": 22.87334,
+    "name": "Pańki",
+    "label": "Pańki, gmina Choroszcz, powiat białostocki, województwo podlaskie, Polska"
+   },
+   {
+    "lat": 50.88593,
+    "lng": 18.76406,
+    "name": "gmina Panki",
+    "label": "gmina Panki, powiat kłobucki, województwo śląskie, 42-140, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:12.844Z"
+ },
+ "v2|Polska": {
+  "list": [
+   {
+    "lat": 52.21593,
+    "lng": 19.13442,
+    "name": "Polska",
+    "label": "Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:13.909Z"
+ },
+ "v2|Kamienica Polska": {
+  "list": [
+   {
+    "lat": 50.68396,
+    "lng": 19.15423,
+    "name": "Kamienica Polska",
+    "label": "Kamienica Polska, gmina Kamienica Polska, powiat częstochowski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:14.912Z"
+ },
+ "v2|Glinica": {
+  "list": [
+   {
+    "lat": 50.30538,
+    "lng": 20.08029,
+    "name": "Glinica",
+    "label": "Glinica, gmina Miechów, powiat miechowski, województwo małopolskie, Polska"
+   },
+   {
+    "lat": 50.85981,
+    "lng": 16.83779,
+    "name": "Glinica",
+    "label": "Glinica, gmina Jordanów Śląski, powiat wrocławski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 51.64796,
+    "lng": 15.97448,
+    "name": "Glinica",
+    "label": "Glinica, gmina Żukowice, powiat głogowski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 50.71805,
+    "lng": 18.63938,
+    "name": "Glinica",
+    "label": "Glinica, gmina Ciasna, powiat lubliniecki, województwo śląskie, 42-793, Polska"
+   },
+   {
+    "lat": 52.90859,
+    "lng": 23.52909,
+    "name": "Glinica",
+    "label": "Glinica, Narew, gmina Narew, powiat hajnowski, województwo podlaskie, 17-210, Polska"
+   },
+   {
+    "lat": 50.72307,
+    "lng": 16.33271,
+    "name": "Glinica",
+    "label": "Glinica, Suliszów, Jedlina-Zdrój, powiat wałbrzyski, województwo dolnośląskie, 58-330, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:16.209Z"
+ },
+ "v2|Promień Glinica": {
+  "list": [],
+  "at": "2026-12-20T19:50:17.114Z"
+ },
+ "v2|Konopiska": {
+  "list": [
+   {
+    "lat": 50.72693,
+    "lng": 19.01028,
+    "name": "Konopiska",
+    "label": "Konopiska, gmina Konopiska, powiat częstochowski, województwo śląskie, 42-274, Polska"
+   },
+   {
+    "lat": 51.085,
+    "lng": 21.77611,
+    "name": "Konopiska",
+    "label": "Konopiska, Pawłowice, gmina Solec nad Wisłą, powiat lipski, województwo mazowieckie, 27-330, Polska"
+   },
+   {
+    "lat": 50.71743,
+    "lng": 18.99661,
+    "name": "gmina Konopiska",
+    "label": "gmina Konopiska, powiat częstochowski, województwo śląskie, 42-274, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:18.239Z"
+ },
+ "v2|Lot Konopiska": {
+  "list": [],
+  "at": "2026-12-20T19:50:19.799Z"
+ },
+ "v2|Krzepice": {
+  "list": [
+   {
+    "lat": 50.9707,
+    "lng": 18.72552,
+    "name": "Krzepice",
+    "label": "Krzepice, gmina Krzepice, powiat kłobucki, województwo śląskie, 42-160, Polska"
+   },
+   {
+    "lat": 50.7921,
+    "lng": 17.12285,
+    "name": "Krzepice",
+    "label": "Krzepice, gmina Strzelin, powiat strzeliński, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 50.73239,
+    "lng": 19.84067,
+    "name": "Krzepice",
+    "label": "Krzepice, gmina Secemin, powiat włoszczowski, województwo świętokrzyskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:20.472Z"
+ },
+ "v2|Liswarta Krzepice": {
+  "list": [],
+  "at": "2026-12-20T19:50:21.582Z"
+ },
+ "v2|Knurów": {
+  "list": [
+   {
+    "lat": 50.20718,
+    "lng": 18.66371,
+    "name": "Knurów",
+    "label": "Knurów, powiat gliwicki, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.22165,
+    "lng": 18.67066,
+    "name": "Knurów",
+    "label": "Knurów, powiat gliwicki, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 49.48145,
+    "lng": 20.18407,
+    "name": "Knurów",
+    "label": "Knurów, gmina Nowy Targ, powiat nowotarski, województwo małopolskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:22.805Z"
+ },
+ "v2|Concordia Knurów": {
+  "list": [],
+  "at": "2026-12-20T19:50:23.781Z"
+ },
+ "v2|Bytom": {
+  "list": [
+   {
+    "lat": 50.34704,
+    "lng": 18.92319,
+    "name": "Bytom",
+    "label": "Bytom, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.36529,
+    "lng": 18.87226,
+    "name": "Bytom",
+    "label": "Bytom, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:24.886Z"
+ },
+ "v2|Polonia Bytom": {
+  "list": [
+   {
+    "lat": 50.34704,
+    "lng": 18.92319,
+    "name": "Bytom",
+    "label": "Bytom, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.36529,
+    "lng": 18.87226,
+    "name": "Bytom",
+    "label": "Bytom, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:26.736Z"
+ },
+ "v2|Zabrze": {
+  "list": [
+   {
+    "lat": 50.30862,
+    "lng": 18.78637,
+    "name": "Zabrze",
+    "label": "Zabrze, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.31428,
+    "lng": 18.78158,
+    "name": "Zabrze",
+    "label": "Zabrze, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:27.240Z"
+ },
+ "v2|Sparta Zabrze": {
+  "list": [],
+  "at": "2026-12-20T19:50:28.641Z"
+ },
+ "v2|Pilchowice": {
+  "list": [
+   {
+    "lat": 50.21478,
+    "lng": 18.56262,
+    "name": "Pilchowice",
+    "label": "Pilchowice, gmina Pilchowice, powiat gliwicki, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 44-145, Polska"
+   },
+   {
+    "lat": 50.97943,
+    "lng": 15.63677,
+    "name": "Pilchowice",
+    "label": "Pilchowice, gmina Wleń, powiat lwówecki, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 50.21854,
+    "lng": 18.56135,
+    "name": "gmina Pilchowice",
+    "label": "gmina Pilchowice, powiat gliwicki, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:29.749Z"
+ },
+ "v2|Victoria Pilchowice": {
+  "list": [],
+  "at": "2026-12-20T19:50:30.413Z"
+ },
+ "v2|Biały Brzeziny Śląskie, Piekary Śląskie": {
+  "list": [],
+  "at": "2026-12-20T19:50:31.658Z"
+ },
+ "v2|Piekary Śląskie": {
+  "list": [
+   {
+    "lat": 50.37578,
+    "lng": 18.93794,
+    "name": "Piekary Śląskie",
+    "label": "Piekary Śląskie, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.38403,
+    "lng": 18.94564,
+    "name": "Piekary Śląskie",
+    "label": "Piekary Śląskie, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:32.607Z"
+ },
+ "v2|Stare Tarnowice, Tarnowskie Góry": {
+  "list": [
+   {
+    "lat": 50.43943,
+    "lng": 18.81226,
+    "name": "Stare Tarnowice",
+    "label": "Stare Tarnowice, Tarnowskie Góry, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.44071,
+    "lng": 18.81556,
+    "name": "Stare Tarnowice",
+    "label": "Stare Tarnowice, Tarnowskie Góry, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-612, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:33.740Z"
+ },
+ "v2|Tarnowskie Góry": {
+  "list": [
+   {
+    "lat": 50.46541,
+    "lng": 18.83359,
+    "name": "Tarnowskie Góry",
+    "label": "Tarnowskie Góry, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.44452,
+    "lng": 18.85548,
+    "name": "Tarnowskie Góry",
+    "label": "Tarnowskie Góry, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:35.295Z"
+ },
+ "v2|Borowa Wieś, Mikołów": {
+  "list": [
+   {
+    "lat": 50.22355,
+    "lng": 18.81964,
+    "name": "Borowa Wieś",
+    "label": "Borowa Wieś, Mikołów, powiat mikołowski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 43-190, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:35.940Z"
+ },
+ "v2|Mikołów": {
+  "list": [
+   {
+    "lat": 50.196,
+    "lng": 18.85393,
+    "name": "Mikołów",
+    "label": "Mikołów, powiat mikołowski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.16918,
+    "lng": 18.90442,
+    "name": "Mikołów",
+    "label": "Mikołów, powiat mikołowski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:37.490Z"
+ },
+ "v2|Boruszowice": {
+  "list": [
+   {
+    "lat": 50.51291,
+    "lng": 18.7701,
+    "name": "Boruszowice",
+    "label": "Boruszowice, gmina Tworóg, powiat tarnogórski, województwo śląskie, 42-690, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:38.140Z"
+ },
+ "v2|Olimpia Boruszowice": {
+  "list": [],
+  "at": "2026-12-20T19:50:39.706Z"
+ },
+ "v2|Bobrowniki Śląskie, Tarnowskie Góry": {
+  "list": [
+   {
+    "lat": 50.42372,
+    "lng": 18.86417,
+    "name": "Bobrowniki Śląskie",
+    "label": "Bobrowniki Śląskie, Bobrowniki Śląskie-Piekary Rudne, Bobrowniki Śląskie — Piekary Rudne, Tarnowskie Góry, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-605, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:40.393Z"
+ },
+ "v2|Radzionków": {
+  "list": [
+   {
+    "lat": 50.40027,
+    "lng": 18.90262,
+    "name": "Radzionków",
+    "label": "Radzionków, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-922, Polska"
+   },
+   {
+    "lat": 50.40151,
+    "lng": 18.9033,
+    "name": "Radzionków",
+    "label": "Radzionków, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-922, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:41.925Z"
+ },
+ "v2|Ruch Radzionków": {
+  "list": [],
+  "at": "2026-12-20T19:50:42.750Z"
+ },
+ "v2|Strzybnica, Tarnowskie Góry": {
+  "list": [
+   {
+    "lat": 50.48027,
+    "lng": 18.80037,
+    "name": "Strzybnica",
+    "label": "Strzybnica, Tarnowskie Góry, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.47973,
+    "lng": 18.79864,
+    "name": "Strzybnica",
+    "label": "Strzybnica, Tarnowskie Góry, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-609, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:43.743Z"
+ },
+ "v2|Łabędy, Gliwice": {
+  "list": [
+   {
+    "lat": 50.34711,
+    "lng": 18.63312,
+    "name": "Łabędy",
+    "label": "Łabędy, Gliwice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:44.983Z"
+ },
+ "v2|Gliwice": {
+  "list": [
+   {
+    "lat": 50.29411,
+    "lng": 18.66573,
+    "name": "Gliwice",
+    "label": "Gliwice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.30113,
+    "lng": 18.66235,
+    "name": "Gliwice",
+    "label": "Gliwice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:45.902Z"
+ },
+ "v2|Miechowice, Bytom": {
+  "list": [
+   {
+    "lat": 50.36297,
+    "lng": 18.84247,
+    "name": "Miechowice",
+    "label": "Miechowice, Bytom, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.36106,
+    "lng": 18.84951,
+    "name": "Miechowice",
+    "label": "Miechowice, Bytom, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-908, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:47.061Z"
+ },
+ "v2|Sośnica Gliwice": {
+  "list": [
+   {
+    "lat": 50.29065,
+    "lng": 18.73022,
+    "name": "Sośnica",
+    "label": "Sośnica, Gliwice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:48.606Z"
+ },
+ "v2|Carbo Gliwice": {
+  "list": [],
+  "at": "2026-12-20T19:50:49.769Z"
+ },
+ "v2|Paniówki": {
+  "list": [
+   {
+    "lat": 50.23169,
+    "lng": 18.78176,
+    "name": "Paniówki",
+    "label": "Paniówki, gmina Gierałtowice, powiat gliwicki, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 44-177, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:50.667Z"
+ },
+ "v2|Tempo Paniówki": {
+  "list": [],
+  "at": "2026-12-20T19:50:51.792Z"
+ },
+ "v2|Walka Zabrze": {
+  "list": [],
+  "at": "2026-12-20T19:50:52.758Z"
+ },
+ "v2|Rekord Bielsko-Biała": {
+  "list": [],
+  "at": "2026-12-20T19:50:53.769Z"
+ },
+ "v2|Czaniec": {
+  "list": [
+   {
+    "lat": 49.84875,
+    "lng": 19.26204,
+    "name": "Czaniec",
+    "label": "Czaniec, gmina Porąbka, powiat bielski, województwo śląskie, 43-354, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:54.753Z"
+ },
+ "v2|Zdrój": {
+  "list": [
+   {
+    "lat": 54.3,
+    "lng": 20.25,
+    "name": "Zdrój",
+    "label": "Zdrój, gmina Lelkowo, powiat braniewski, województwo warmińsko-mazurskie, 14-521, Polska"
+   },
+   {
+    "lat": 52.22285,
+    "lng": 16.33622,
+    "name": "Zdrój",
+    "label": "Zdrój, gmina Grodzisk Wielkopolski, powiat grodziski, województwo wielkopolskie, 62-065, Polska"
+   },
+   {
+    "lat": 53.90407,
+    "lng": 15.21213,
+    "name": "Zdrój",
+    "label": "Zdrój, Brodniki, gmina Gryfice, powiat gryficki, województwo zachodniopomorskie, 72-300, Polska"
+   },
+   {
+    "lat": 53.89917,
+    "lng": 15.22257,
+    "name": "Zdrój",
+    "label": "Zdrój, Brodniki, gmina Gryfice, powiat gryficki, województwo zachodniopomorskie, 72-300, Polska"
+   },
+   {
+    "lat": 54.18364,
+    "lng": 19.38477,
+    "name": "Zdrój",
+    "label": "Zdrój, Elbląg, województwo warmińsko-mazurskie, 82-300, Polska"
+   },
+   {
+    "lat": 52.71843,
+    "lng": 21.50178,
+    "name": "Zdrój",
+    "label": "Zdrój, Sieczychy, gmina Długosiodło, powiat wyszkowski, województwo mazowieckie, 07-211, Polska"
+   },
+   {
+    "lat": 53.36667,
+    "lng": 21.46167,
+    "name": "Zdrój",
+    "label": "Zdrój, Gadomskie, Wykrot, gmina Myszyniec, powiat ostrołęcki, województwo mazowieckie, 07-430, Polska"
+   },
+   {
+    "lat": 49.98194,
+    "lng": 22.30639,
+    "name": "Zdrój",
+    "label": "Zdrój, Husów, gmina Markowa, powiat łańcucki, województwo podkarpackie, 37-121, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:56.035Z"
+ },
+ "v2|Goczałkowice Zdrój": {
+  "list": [
+   {
+    "lat": 49.94372,
+    "lng": 18.96605,
+    "name": "Goczałkowice-Zdrój",
+    "label": "Goczałkowice-Zdrój, gmina Goczałkowice-Zdrój, powiat pszczyński, województwo śląskie, 43-230, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:56.984Z"
+ },
+ "v2|Mszana": {
+  "list": [
+   {
+    "lat": 49.96895,
+    "lng": 18.529,
+    "name": "Mszana",
+    "label": "Mszana, gmina Mszana, powiat wodzisławski, województwo śląskie, 44-325, Polska"
+   },
+   {
+    "lat": 49.49465,
+    "lng": 21.64847,
+    "name": "Mszana",
+    "label": "Mszana, gmina Dukla, powiat krośnieński, województwo podkarpackie, Polska"
+   },
+   {
+    "lat": 49.67798,
+    "lng": 20.08201,
+    "name": "Mszana Dolna",
+    "label": "Mszana Dolna, powiat limanowski, województwo małopolskie, 34-730, Polska"
+   },
+   {
+    "lat": 49.68108,
+    "lng": 20.0765,
+    "name": "Mszana Dolna",
+    "label": "Mszana Dolna, powiat limanowski, województwo małopolskie, 34-730, Polska"
+   },
+   {
+    "lat": 49.65231,
+    "lng": 20.13276,
+    "name": "gmina Mszana Dolna",
+    "label": "gmina Mszana Dolna, powiat limanowski, województwo małopolskie, Polska"
+   },
+   {
+    "lat": 49.98051,
+    "lng": 18.55756,
+    "name": "gmina Mszana",
+    "label": "gmina Mszana, powiat wodzisławski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:50:58.555Z"
+ },
+ "v2|Start Mszana": {
+  "list": [],
+  "at": "2026-12-20T19:50:59.372Z"
+ },
+ "v2|Tworków": {
+  "list": [
+   {
+    "lat": 50.00672,
+    "lng": 18.23568,
+    "name": "Tworków",
+    "label": "Tworków, gmina Krzyżanowice, powiat raciborski, województwo śląskie, 47-451, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:00.279Z"
+ },
+ "v2|Świerklany": {
+  "list": [
+   {
+    "lat": 50.01919,
+    "lng": 18.5778,
+    "name": "Świerklany",
+    "label": "Świerklany, gmina Świerklany, powiat rybnicki, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.02892,
+    "lng": 18.57903,
+    "name": "gmina Świerklany",
+    "label": "gmina Świerklany, powiat rybnicki, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:01.862Z"
+ },
+ "v2|Forteca Świerklany": {
+  "list": [],
+  "at": "2026-12-20T19:51:02.545Z"
+ },
+ "v2|Żywiec": {
+  "list": [
+   {
+    "lat": 49.7065,
+    "lng": 19.21915,
+    "name": "Żywiec",
+    "label": "Żywiec, powiat żywiecki, województwo śląskie, 34-300, Polska"
+   },
+   {
+    "lat": 49.68903,
+    "lng": 19.20305,
+    "name": "Żywiec",
+    "label": "Żywiec, powiat żywiecki, województwo śląskie, 34-300, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:03.632Z"
+ },
+ "v2|Stal-Śrubiarnia Żywiec": {
+  "list": [],
+  "at": "2026-12-20T19:51:05.201Z"
+ },
+ "v2|Puńców": {
+  "list": [
+   {
+    "lat": 49.71745,
+    "lng": 18.66894,
+    "name": "Puńców",
+    "label": "Puńców, gmina Goleszów, powiat cieszyński, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:05.827Z"
+ },
+ "v2|Tempo Puńców": {
+  "list": [],
+  "at": "2026-12-20T19:51:06.979Z"
+ },
+ "v2|Skoczów": {
+  "list": [
+   {
+    "lat": 49.7999,
+    "lng": 18.78776,
+    "name": "Skoczów",
+    "label": "Skoczów, gmina Skoczów, powiat cieszyński, województwo śląskie, Polska"
+   },
+   {
+    "lat": 54.12645,
+    "lng": 15.84978,
+    "name": "Skoczów",
+    "label": "Skoczów, gmina Dygowo, powiat kołobrzeski, województwo zachodniopomorskie, 78-114, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:08.198Z"
+ },
+ "v2|Beskid Skoczów": {
+  "list": [],
+  "at": "2026-12-20T19:51:09.196Z"
+ },
+ "v2|Drogomyśl": {
+  "list": [
+   {
+    "lat": 49.86923,
+    "lng": 18.75694,
+    "name": "Drogomyśl",
+    "label": "Drogomyśl, gmina Strumień, powiat cieszyński, województwo śląskie, 43-424, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:10.276Z"
+ },
+ "v2|Błyskawica Drogomyśl": {
+  "list": [],
+  "at": "2026-12-20T19:51:11.391Z"
+ },
+ "v2|Wilkowice": {
+  "list": [
+   {
+    "lat": 51.93722,
+    "lng": 18.98194,
+    "name": "Wilkowice",
+    "label": "Wilkowice, gmina Wartkowice, powiat poddębicki, województwo łódzkie, 99-220, Polska"
+   },
+   {
+    "lat": 51.82364,
+    "lng": 20.14293,
+    "name": "Wilkowice",
+    "label": "Wilkowice, gmina Rawa Mazowiecka, powiat rawski, województwo łódzkie, 96-200, Polska"
+   },
+   {
+    "lat": 54.44603,
+    "lng": 16.70454,
+    "name": "Wilkowice",
+    "label": "Wilkowice, gmina Postomino, powiat sławieński, województwo zachodniopomorskie, 76-113, Polska"
+   },
+   {
+    "lat": 50.43748,
+    "lng": 18.75547,
+    "name": "Wilkowice",
+    "label": "Wilkowice, gmina Zbrosławice, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-674, Polska"
+   },
+   {
+    "lat": 49.76263,
+    "lng": 19.09286,
+    "name": "Wilkowice",
+    "label": "Wilkowice, gmina Wilkowice, powiat bielski, województwo śląskie, 43-365, Polska"
+   },
+   {
+    "lat": 50.68383,
+    "lng": 21.50119,
+    "name": "Wilkowice",
+    "label": "Wilkowice, gmina Klimontów, powiat sandomierski, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 50.94957,
+    "lng": 17.09332,
+    "name": "Wilkowice",
+    "label": "Wilkowice, gmina Żórawina, powiat wrocławski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 52.50497,
+    "lng": 19.04488,
+    "name": "Wilkowice",
+    "label": "Wilkowice, gmina Choceń, powiat włocławski, województwo kujawsko-pomorskie, Polska"
+   },
+   {
+    "lat": 51.8835,
+    "lng": 16.53123,
+    "name": "Wilkowice",
+    "label": "Wilkowice, gmina Lipno, powiat leszczyński, województwo wielkopolskie, 64-115, Polska"
+   },
+   {
+    "lat": 49.89867,
+    "lng": 19.4669,
+    "name": "Wilkowice",
+    "label": "Wilkowice, Tomice, gmina Tomice, powiat wadowicki, województwo małopolskie, 34-100, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:12.962Z"
+ },
+ "v2|Stal Bielsko-Biała": {
+  "list": [],
+  "at": "2026-12-20T19:51:13.632Z"
+ },
+ "v2|Lędziny": {
+  "list": [
+   {
+    "lat": 50.13793,
+    "lng": 19.13153,
+    "name": "Lędziny",
+    "label": "Lędziny, powiat bieruńsko-lędziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.12862,
+    "lng": 19.11609,
+    "name": "Lędziny",
+    "label": "Lędziny, powiat bieruńsko-lędziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.66996,
+    "lng": 18.02946,
+    "name": "Lędziny",
+    "label": "Lędziny, gmina Chrząstowice, powiat opolski, województwo opolskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:14.739Z"
+ },
+ "v2|Dankowice": {
+  "list": [
+   {
+    "lat": 50.72099,
+    "lng": 17.0142,
+    "name": "Dankowice",
+    "label": "Dankowice, gmina Strzelin, powiat strzeliński, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 49.93131,
+    "lng": 19.10805,
+    "name": "Dankowice",
+    "label": "Dankowice, gmina Wilamowice, powiat bielski, województwo śląskie, 43-331, Polska"
+   },
+   {
+    "lat": 51.62134,
+    "lng": 15.97577,
+    "name": "Dankowice",
+    "label": "Dankowice, gmina Żukowice, powiat głogowski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 50.85717,
+    "lng": 16.87141,
+    "name": "Dankowice",
+    "label": "Dankowice, gmina Jordanów Śląski, powiat wrocławski, województwo dolnośląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:16.293Z"
+ },
+ "v2|Pasjonat Dankowice": {
+  "list": [],
+  "at": "2026-12-20T19:51:17.063Z"
+ },
+ "v2|Istebna": {
+  "list": [
+   {
+    "lat": 49.57483,
+    "lng": 18.89354,
+    "name": "Istebna",
+    "label": "Istebna, gmina Istebna, powiat cieszyński, województwo śląskie, 43-470, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:18.081Z"
+ },
+ "v2|Góral Istebna": {
+  "list": [],
+  "at": "2026-12-20T19:51:19.192Z"
+ },
+ "v2|Pawłowice": {
+  "list": [
+   {
+    "lat": 49.96089,
+    "lng": 18.71619,
+    "name": "Pawłowice",
+    "label": "Pawłowice, gmina Pawłowice, powiat pszczyński, województwo śląskie, 43-250, Polska"
+   },
+   {
+    "lat": 51.85111,
+    "lng": 20.61611,
+    "name": "Pawłowice",
+    "label": "Pawłowice, gmina Mszczonów, powiat żyrardowski, województwo mazowieckie, Polska"
+   },
+   {
+    "lat": 51.94393,
+    "lng": 20.87771,
+    "name": "Pawłowice",
+    "label": "Pawłowice, gmina Tarczyn, powiat piaseczyński, województwo mazowieckie, Polska"
+   },
+   {
+    "lat": 52.16504,
+    "lng": 19.4695,
+    "name": "Pawłowice",
+    "label": "Pawłowice, gmina Krzyżanów, powiat kutnowski, województwo łódzkie, Polska"
+   },
+   {
+    "lat": 50.45406,
+    "lng": 18.49083,
+    "name": "Pawłowice",
+    "label": "Pawłowice, gmina Toszek, powiat gliwicki, województwo śląskie, 44-180, Polska"
+   },
+   {
+    "lat": 51.82494,
+    "lng": 16.75434,
+    "name": "Pawłowice",
+    "label": "Pawłowice, gmina Krzemieniewo, powiat leszczyński, województwo wielkopolskie, 64-122, Polska"
+   },
+   {
+    "lat": 51.70607,
+    "lng": 20.66573,
+    "name": "Pawłowice",
+    "label": "Pawłowice, gmina Mogielnica, powiat grójecki, województwo mazowieckie, Polska"
+   },
+   {
+    "lat": 50.58252,
+    "lng": 20.09112,
+    "name": "Pawłowice",
+    "label": "Pawłowice, gmina Sędziszów, powiat jędrzejowski, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 52.22909,
+    "lng": 20.46371,
+    "name": "Pawłowice",
+    "label": "Pawłowice, gmina Teresin, powiat sochaczewski, województwo mazowieckie, Polska"
+   },
+   {
+    "lat": 52.04883,
+    "lng": 17.54238,
+    "name": "Pawłowice",
+    "label": "Pawłowice, gmina Żerków, powiat jarociński, województwo wielkopolskie, 63-210, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:20.720Z"
+ },
+ "v2|Pniówek Pawłowice": {
+  "list": [
+   {
+    "lat": 49.96407,
+    "lng": 18.67305,
+    "name": "Pniówek",
+    "label": "Pniówek, gmina Pawłowice, powiat pszczyński, województwo śląskie, 43-251, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:21.403Z"
+ },
+ "v2|Ornontowice": {
+  "list": [
+   {
+    "lat": 50.18551,
+    "lng": 18.75987,
+    "name": "Ornontowice",
+    "label": "Ornontowice, gmina Ornontowice, powiat mikołowski, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.18209,
+    "lng": 18.75659,
+    "name": "gmina Ornontowice",
+    "label": "gmina Ornontowice, powiat mikołowski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:22.452Z"
+ },
+ "v2|Gwarek Ornontowice": {
+  "list": [],
+  "at": "2026-12-20T19:51:23.585Z"
+ },
+ "v2|Zagłębie Sosnowiec": {
+  "list": [],
+  "at": "2026-12-20T19:51:24.737Z"
+ },
+ "v2|Koniecpol": {
+  "list": [
+   {
+    "lat": 50.77253,
+    "lng": 19.67697,
+    "name": "Koniecpol",
+    "label": "Koniecpol, gmina Koniecpol, powiat częstochowski, województwo śląskie, 42-230, Polska"
+   },
+   {
+    "lat": 50.45408,
+    "lng": 21.64855,
+    "name": "Koniecpol",
+    "label": "Koniecpol, Ślęzaki, gmina Baranów Sandomierski, powiat tarnobrzeski, województwo podkarpackie, 39-450, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:26.259Z"
+ },
+ "v2|Pilica Koniecpol": {
+  "list": [],
+  "at": "2026-12-20T19:51:27.360Z"
+ },
+ "v2|Miedary": {
+  "list": [
+   {
+    "lat": 50.45479,
+    "lng": 18.76158,
+    "name": "Miedary",
+    "label": "Miedary, gmina Zbrosławice, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-676, Polska"
+   },
+   {
+    "lat": 50.35966,
+    "lng": 18.26408,
+    "name": "Miedary",
+    "label": "Miedary, Kędzierzyn-Koźle, powiat kędzierzyńsko-kozielski, województwo opolskie, 47-225, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:28.453Z"
+ },
+ "v2|Orzeł Miedary": {
+  "list": [],
+  "at": "2026-12-20T19:51:29.130Z"
+ },
+ "v2|Sarmacja Będzin": {
+  "list": [],
+  "at": "2026-12-20T19:51:30.680Z"
+ },
+ "v2|Rędziny": {
+  "list": [
+   {
+    "lat": 50.97288,
+    "lng": 19.62621,
+    "name": "Rędziny",
+    "label": "Rędziny, gmina Żytno, powiat radomszczański, województwo łódzkie, 97-532, Polska"
+   },
+   {
+    "lat": 50.81283,
+    "lng": 15.94423,
+    "name": "Rędziny",
+    "label": "Rędziny, gmina Kamienna Góra, powiat kamiennogórski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 50.68444,
+    "lng": 19.86278,
+    "name": "Rędziny",
+    "label": "Rędziny, gmina Szczekociny, powiat zawierciański, województwo śląskie, 42-445, Polska"
+   },
+   {
+    "lat": 50.86439,
+    "lng": 19.22357,
+    "name": "Rędziny",
+    "label": "Rędziny, gmina Rędziny, powiat częstochowski, województwo śląskie, 42-242, Polska"
+   },
+   {
+    "lat": 50.31303,
+    "lng": 21.04343,
+    "name": "Rędzina",
+    "label": "Rędzina, Laskówka Delastowska, Lubasz, gmina Szczucin, powiat dąbrowski, województwo małopolskie, 33-230, Polska"
+   },
+   {
+    "lat": 50.58871,
+    "lng": 19.93749,
+    "name": "Rędziny",
+    "label": "Rędziny, Raszków, gmina Słupia, powiat jędrzejowski, województwo świętokrzyskie, 28-350, Polska"
+   },
+   {
+    "lat": 50.38518,
+    "lng": 19.71563,
+    "name": "Rędziny",
+    "label": "Rędziny, Dłużec, gmina Wolbrom, powiat olkuski, województwo małopolskie, 32-340, Polska"
+   },
+   {
+    "lat": 50.55139,
+    "lng": 22.14083,
+    "name": "Rędziny",
+    "label": "Rędziny, Pysznica, gmina Pysznica, powiat stalowowolski, województwo podkarpackie, 37-403, Polska"
+   },
+   {
+    "lat": 50.07992,
+    "lng": 21.68444,
+    "name": "Rędziny",
+    "label": "Rędziny, Sędziszów Małopolski, gmina Sędziszów Małopolski, powiat ropczycko-sędziszowski, województwo podkarpackie, 39-120, Polska"
+   },
+   {
+    "lat": 50.49028,
+    "lng": 19.75944,
+    "name": "Wierzbica - Rędziny",
+    "label": "Wierzbica - Rędziny, Wierzbica, gmina Pilica, powiat zawierciański, województwo śląskie, 42-439, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:31.364Z"
+ },
+ "v2|Unia Rędziny": {
+  "list": [],
+  "at": "2026-12-20T19:51:32.441Z"
+ },
+ "v2|Miasteczko Śląskie": {
+  "list": [
+   {
+    "lat": 50.49157,
+    "lng": 18.92302,
+    "name": "Miasteczko Śląskie",
+    "label": "Miasteczko Śląskie, powiat tarnogórski, województwo śląskie, 42-610, Polska"
+   },
+   {
+    "lat": 50.49427,
+    "lng": 18.96417,
+    "name": "Miasteczko Śląskie",
+    "label": "Miasteczko Śląskie, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-610, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:34.012Z"
+ },
+ "v2|Odra Miasteczko Śląskie": {
+  "list": [],
+  "at": "2026-12-20T19:51:34.803Z"
+ },
+ "v2|Świętochłowice": {
+  "list": [
+   {
+    "lat": 50.29796,
+    "lng": 18.90619,
+    "name": "Świętochłowice",
+    "label": "Świętochłowice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.29058,
+    "lng": 18.91951,
+    "name": "Świętochłowice",
+    "label": "Świętochłowice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:35.892Z"
+ },
+ "v2|Śląsk Świętochłowice": {
+  "list": [],
+  "at": "2026-12-20T19:51:37.341Z"
+ },
+ "v2|Unia Dąbrowa Górnicza": {
+  "list": [],
+  "at": "2026-12-20T19:51:37.981Z"
+ },
+ "v2|Przyszowice": {
+  "list": [
+   {
+    "lat": 50.2494,
+    "lng": 18.74205,
+    "name": "Przyszowice",
+    "label": "Przyszowice, gmina Gierałtowice, powiat gliwicki, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 44-178, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:39.055Z"
+ },
+ "v2|Jedność Przyszowice": {
+  "list": [],
+  "at": "2026-12-20T19:51:40.204Z"
+ },
+ "v2|Sierakowice": {
+  "list": [
+   {
+    "lat": 54.34519,
+    "lng": 17.89356,
+    "name": "Sierakowice",
+    "label": "Sierakowice, gmina Sierakowice, powiat kartuski, województwo pomorskie, 83-340, Polska"
+   },
+   {
+    "lat": 50.27993,
+    "lng": 18.46406,
+    "name": "Sierakowice",
+    "label": "Sierakowice, gmina Sośnicowice, powiat gliwicki, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 44-156, Polska"
+   },
+   {
+    "lat": 49.97642,
+    "lng": 20.87068,
+    "name": "Sierachowice",
+    "label": "Sierachowice, Mikołajowice, gmina Wierzchosławice, powiat tarnowski, województwo małopolskie, 33-121, Polska"
+   },
+   {
+    "lat": 54.35094,
+    "lng": 17.8735,
+    "name": "gmina Sierakowice",
+    "label": "gmina Sierakowice, powiat kartuski, województwo pomorskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:41.347Z"
+ },
+ "v2|Start Sierakowice": {
+  "list": [],
+  "at": "2026-12-20T19:51:42.531Z"
+ },
+ "v2|Żarki": {
+  "list": [
+   {
+    "lat": 50.62596,
+    "lng": 19.36456,
+    "name": "Żarki",
+    "label": "Żarki, gmina Żarki, powiat myszkowski, województwo śląskie, 42-310, Polska"
+   },
+   {
+    "lat": 54.15848,
+    "lng": 21.07476,
+    "name": "Dzierżążnik",
+    "label": "Dzierżążnik, Łankiejmy, gmina Korsze, powiat kętrzyński, województwo warmińsko-mazurskie, 11-430, Polska"
+   },
+   {
+    "lat": 51.20964,
+    "lng": 15.05691,
+    "name": "Żarki Średnie",
+    "label": "Żarki Średnie, gmina Pieńsk, powiat zgorzelecki, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 50.08031,
+    "lng": 19.34961,
+    "name": "Żarki",
+    "label": "Żarki, gmina Libiąż, powiat chrzanowski, województwo małopolskie, Polska"
+   },
+   {
+    "lat": 51.68982,
+    "lng": 16.6461,
+    "name": "Żarki",
+    "label": "Żarki, Sułków, gmina Góra, powiat górowski, województwo dolnośląskie, Polska"
+   },
+   {
+    "lat": 51.6909,
+    "lng": 16.64838,
+    "name": "Żarki",
+    "label": "Żarki, Sułków, gmina Góra, powiat górowski, województwo dolnośląskie, 56-200, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:43.640Z"
+ },
+ "v2|Zieloni Żarki": {
+  "list": [],
+  "at": "2026-12-20T19:51:44.645Z"
+ },
+ "v2|Ruch Chorzów": {
+  "list": [],
+  "at": "2026-12-20T19:51:45.787Z"
+ },
+ "v2|Siewierz": {
+  "list": [
+   {
+    "lat": 50.47101,
+    "lng": 19.23189,
+    "name": "Siewierz",
+    "label": "Siewierz, gmina Siewierz, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-470, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:46.943Z"
+ },
+ "v2|Przemsza Siewierz": {
+  "list": [],
+  "at": "2026-12-20T19:51:47.942Z"
+ },
+ "v2|Czechowice-Dziedzice": {
+  "list": [
+   {
+    "lat": 49.91121,
+    "lng": 19.00756,
+    "name": "Czechowice-Dziedzice",
+    "label": "Czechowice-Dziedzice, gmina Czechowice-Dziedzice, powiat bielski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:49.024Z"
+ },
+ "v2|Czechowice": {
+  "list": [
+   {
+    "lat": 51.72612,
+    "lng": 20.03814,
+    "name": "Czechowice",
+    "label": "Czechowice, gmina Żelechlinek, powiat tomaszowski, województwo łódzkie, Polska"
+   },
+   {
+    "lat": 52.18483,
+    "lng": 20.88469,
+    "name": "Czechowice",
+    "label": "Czechowice, Ursus, Warszawa, województwo mazowieckie, 02-495, Polska"
+   },
+   {
+    "lat": 50.36475,
+    "lng": 18.63906,
+    "name": "Czechowice",
+    "label": "Czechowice, Gliwice, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 44-110, Polska"
+   },
+   {
+    "lat": 49.91121,
+    "lng": 19.00756,
+    "name": "Czechowice-Dziedzice",
+    "label": "Czechowice-Dziedzice, gmina Czechowice-Dziedzice, powiat bielski, województwo śląskie, Polska"
+   },
+   {
+    "lat": 49.90409,
+    "lng": 18.9566,
+    "name": "gmina Czechowice-Dziedzice",
+    "label": "gmina Czechowice-Dziedzice, powiat bielski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:50.141Z"
+ },
+ "v2|Łaziska Górne": {
+  "list": [
+   {
+    "lat": 50.15009,
+    "lng": 18.83907,
+    "name": "Łaziska Górne",
+    "label": "Łaziska Górne, powiat mikołowski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.1435,
+    "lng": 18.85126,
+    "name": "Łaziska Górne",
+    "label": "Łaziska Górne, powiat mikołowski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:51.249Z"
+ },
+ "v2|Polonia Łaziska Górne": {
+  "list": [
+   {
+    "lat": 50.15009,
+    "lng": 18.83907,
+    "name": "Łaziska Górne",
+    "label": "Łaziska Górne, powiat mikołowski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   },
+   {
+    "lat": 50.1435,
+    "lng": 18.85126,
+    "name": "Łaziska Górne",
+    "label": "Łaziska Górne, powiat mikołowski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:52.429Z"
+ },
+ "v2|Górne": {
+  "list": [
+   {
+    "lat": 54.25564,
+    "lng": 22.42861,
+    "name": "Górne",
+    "label": "Górne, gmina Gołdap, powiat gołdapski, województwo warmińsko-mazurskie, Polska"
+   },
+   {
+    "lat": 51.25056,
+    "lng": 22.87861,
+    "name": "Górne",
+    "label": "Górne, gmina Milejów, powiat łęczyński, województwo lubelskie, Polska"
+   },
+   {
+    "lat": 53.12669,
+    "lng": 14.97792,
+    "name": "Górne",
+    "label": "Górne, Letnin, gmina Pyrzyce, powiat pyrzycki, województwo zachodniopomorskie, 74-211, Polska"
+   },
+   {
+    "lat": 51.35537,
+    "lng": 18.54314,
+    "name": "Górne",
+    "label": "Górne, gmina Ostrówek, powiat wieluński, województwo łódzkie, Polska"
+   },
+   {
+    "lat": 53.14822,
+    "lng": 16.71517,
+    "name": "Górne",
+    "label": "Górne, Piła, powiat pilski, województwo wielkopolskie, Polska"
+   },
+   {
+    "lat": 49.89453,
+    "lng": 20.74293,
+    "name": "Górne",
+    "label": "Górne, Gwoździec, gmina Zakliczyn, powiat tarnowski, województwo małopolskie, 32-855, Polska"
+   },
+   {
+    "lat": 51.78264,
+    "lng": 22.81405,
+    "name": "Górne",
+    "label": "Górne, Bezwola, gmina Wohyń, powiat radzyński, województwo lubelskie, 21-310, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:53.541Z"
+ },
+ "v2|Bełk": {
+  "list": [
+   {
+    "lat": 50.12989,
+    "lng": 18.71929,
+    "name": "Bełk",
+    "label": "Bełk, gmina Czerwionka-Leszczyny, powiat rybnicki, województwo śląskie, 44-237, Polska"
+   },
+   {
+    "lat": 53.23971,
+    "lng": 19.86783,
+    "name": "Bełk",
+    "label": "Bełk, gmina Lidzbark, powiat działdowski, województwo warmińsko-mazurskie, Polska"
+   },
+   {
+    "lat": 50.55165,
+    "lng": 20.41605,
+    "name": "Bełk",
+    "label": "Bełk, gmina Imielno, powiat jędrzejowski, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 50.27539,
+    "lng": 18.2131,
+    "name": "Bełk",
+    "label": "Bełk, Cisek, gmina Cisek, powiat kędzierzyńsko-kozielski, województwo opolskie, 47-253, Polska"
+   },
+   {
+    "lat": 50.13308,
+    "lng": 18.70955,
+    "name": "Bełk",
+    "label": "Bełk, gmina Czerwionka-Leszczyny, powiat rybnicki, województwo śląskie, 44-237, Polska"
+   },
+   {
+    "lat": 49.52133,
+    "lng": 20.38078,
+    "name": "Bełk",
+    "label": "Bełk, Ochotnica Dolna, gmina Ochotnica Dolna, powiat nowotarski, województwo małopolskie, 20-666, Polska"
+   },
+   {
+    "lat": 49.94592,
+    "lng": 21.82544,
+    "name": "Bełk",
+    "label": "Bełk, Czudec, gmina Czudec, powiat strzyżowski, województwo podkarpackie, 38-120, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:54.634Z"
+ },
+ "v2|Szombierki Bytom": {
+  "list": [
+   {
+    "lat": 50.33792,
+    "lng": 18.89623,
+    "name": "Szombierki",
+    "label": "Szombierki, Bytom, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-907, Polska"
+   },
+   {
+    "lat": 50.33739,
+    "lng": 18.89738,
+    "name": "Szombierki",
+    "label": "Szombierki, Bytom, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-907, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:55.710Z"
+ },
+ "v2|Landek": {
+  "list": [
+   {
+    "lat": 49.8805,
+    "lng": 18.87215,
+    "name": "Landek",
+    "label": "Landek, gmina Jasienica, powiat bielski, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:56.813Z"
+ },
+ "v2|Spójnia Landek": {
+  "list": [],
+  "at": "2026-12-20T19:51:57.892Z"
+ },
+ "v2|Zbrosławice": {
+  "list": [
+   {
+    "lat": 50.41557,
+    "lng": 18.7522,
+    "name": "Zbrosławice",
+    "label": "Zbrosławice, gmina Zbrosławice, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-674, Polska"
+   },
+   {
+    "lat": 50.40788,
+    "lng": 18.73207,
+    "name": "gmina Zbrosławice",
+    "label": "gmina Zbrosławice, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:51:59.119Z"
+ },
+ "v2|Drama Zbrosławice": {
+  "list": [],
+  "at": "2026-12-20T19:52:00.560Z"
+ },
+ "v2|Podlesianka Katowice": {
+  "list": [],
+  "at": "2026-12-20T19:52:01.221Z"
+ },
+ "v2|Ustroń": {
+  "list": [
+   {
+    "lat": 49.71865,
+    "lng": 18.82511,
+    "name": "Ustroń",
+    "label": "Ustroń, powiat cieszyński, województwo śląskie, 43-450, Polska"
+   },
+   {
+    "lat": 49.71815,
+    "lng": 18.80283,
+    "name": "Ustroń",
+    "label": "Ustroń, powiat cieszyński, województwo śląskie, 43-450, Polska"
+   },
+   {
+    "lat": 52.72016,
+    "lng": 17.67883,
+    "name": "Ustroń",
+    "label": "Ustroń, Gałęzewko, gmina Rogowo, powiat żniński, województwo kujawsko-pomorskie, 88-420, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:52:02.356Z"
+ },
+ "v2|Kuźnia Ustroń": {
+  "list": [],
+  "at": "2026-12-20T19:52:03.519Z"
+ },
+ "v2|Piast Gliwice": {
+  "list": [],
+  "at": "2026-12-20T19:52:04.578Z"
+ },
+ "v2|Gwarek Tarnowskie Góry": {
+  "list": [],
+  "at": "2026-12-20T19:52:05.701Z"
+ },
+ "v2|Góry": {
+  "list": [
+   {
+    "lat": 54.09222,
+    "lng": 21.43472,
+    "name": "Góry",
+    "label": "Góry, Czerniki, gmina Kętrzyn, powiat kętrzyński, województwo warmińsko-mazurskie, 11-400, Polska"
+   },
+   {
+    "lat": 53.90196,
+    "lng": 16.04109,
+    "name": "Góry",
+    "label": "Góry, gmina Białogard, powiat białogardzki, województwo zachodniopomorskie, 78-200, Polska"
+   },
+   {
+    "lat": 53.80278,
+    "lng": 23.03036,
+    "name": "Góry",
+    "label": "Góry, gmina Augustów, powiat augustowski, województwo podlaskie, Polska"
+   },
+   {
+    "lat": 52.82358,
+    "lng": 21.57539,
+    "name": "Góry",
+    "label": "Góry, gmina Goworowo, powiat ostrołęcki, województwo mazowieckie, 07-440, Polska"
+   },
+   {
+    "lat": 52.36722,
+    "lng": 17.74861,
+    "name": "Góry",
+    "label": "Góry, gmina Strzałkowo, powiat słupecki, województwo wielkopolskie, 62-420, Polska"
+   },
+   {
+    "lat": 51.67069,
+    "lng": 20.91926,
+    "name": "Góry",
+    "label": "Góry, gmina Promna, powiat białobrzeski, województwo mazowieckie, Polska"
+   },
+   {
+    "lat": 52.02821,
+    "lng": 18.73759,
+    "name": "Góry",
+    "label": "Góry, gmina Uniejów, powiat poddębicki, województwo łódzkie, 99-210, Polska"
+   },
+   {
+    "lat": 54.30401,
+    "lng": 21.72668,
+    "name": "Góry",
+    "label": "Góry, Olszewo Węgorzewskie, gmina Budry, powiat węgorzewski, województwo warmińsko-mazurskie, 11-606, Polska"
+   },
+   {
+    "lat": 52.43124,
+    "lng": 18.22661,
+    "name": "Góry",
+    "label": "Góry, gmina Wilczyn, powiat koniński, województwo wielkopolskie, 62-550, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:52:07.494Z"
+ },
+ "v2|Rozwój Katowice": {
+  "list": [],
+  "at": "2026-12-20T19:52:07.870Z"
+ },
+ "v2|Victoria Częstochowa": {
+  "list": [],
+  "at": "2026-12-20T19:52:09.444Z"
+ },
+ "v2|Dąbie|18.61,50.84,20.01,49.94": {
+  "list": [
+   {
+    "lat": 50.73969,
+    "lng": 19.75681,
+    "name": "Dąbie",
+    "label": "Dąbie, gmina Secemin, powiat włoszczowski, województwo świętokrzyskie, Polska"
+   },
+   {
+    "lat": 50.40563,
+    "lng": 19.13731,
+    "name": "Dąbie",
+    "label": "Dąbie, gmina Psary, powiat będziński, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-504, Polska"
+   },
+   {
+    "lat": 50.06331,
+    "lng": 19.98126,
+    "name": "Dąbie",
+    "label": "Dąbie, Grzegórzki, Kraków, województwo małopolskie, Polska"
+   },
+   {
+    "lat": 50.05944,
+    "lng": 19.97914,
+    "name": "Dąbie",
+    "label": "Dąbie, Grzegórzki, Kraków, województwo małopolskie, 31-560, Polska"
+   },
+   {
+    "lat": 50.035,
+    "lng": 18.74583,
+    "name": "Dąbie",
+    "label": "Dąbie, Kleszczów, Żory, województwo śląskie, 43-167, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:52:58.225Z"
+ },
+ "v2|Wysoka|18.61,50.84,20.01,49.94": {
+  "list": [
+   {
+    "lat": 50.42986,
+    "lng": 19.35336,
+    "name": "Wysoka",
+    "label": "Wysoka, gmina Łazy, powiat zawierciański, województwo śląskie, 42-457, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:52:59.131Z"
+ },
+ "v2|Kościelec|18.32,51.35,19.72,50.45": {
+  "list": [
+   {
+    "lat": 50.89704,
+    "lng": 19.21708,
+    "name": "Kościelec",
+    "label": "Kościelec, gmina Rędziny, powiat częstochowski, województwo śląskie, 42-240, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:53:00.530Z"
+ },
+ "v2|Koniecpol|18.06,50.70,19.46,49.80": {
+  "list": [],
+  "at": "2026-12-20T19:53:01.279Z"
+ },
+ "v2|Pilica Koniecpol|18.06,50.70,19.46,49.80": {
+  "list": [],
+  "at": "2026-12-20T19:53:02.321Z"
+ },
+ "v2|Rędziny|18.06,50.70,19.46,49.80": {
+  "list": [
+   {
+    "lat": 49.91133,
+    "lng": 19.39265,
+    "name": "Rędziny",
+    "label": "Rędziny, Wieprz, gmina Wieprz, powiat wadowicki, województwo małopolskie, 34-108, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:53:03.432Z"
+ },
+ "v2|Krzepice|18.06,50.70,19.46,49.80": {
+  "list": [],
+  "at": "2026-12-20T19:53:04.474Z"
+ },
+ "v2|Liswarta Krzepice|18.06,50.70,19.46,49.80": {
+  "list": [],
+  "at": "2026-12-20T19:53:05.626Z"
+ },
+ "v2|Żarki|18.06,50.70,19.46,49.80": {
+  "list": [
+   {
+    "lat": 50.62596,
+    "lng": 19.36456,
+    "name": "Żarki",
+    "label": "Żarki, gmina Żarki, powiat myszkowski, województwo śląskie, 42-310, Polska"
+   },
+   {
+    "lat": 50.08031,
+    "lng": 19.34961,
+    "name": "Żarki",
+    "label": "Żarki, gmina Libiąż, powiat chrzanowski, województwo małopolskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:53:06.762Z"
+ },
+ "v2|Radzionków|18.17,50.42,19.57,49.52": {
+  "list": [
+   {
+    "lat": 50.40027,
+    "lng": 18.90262,
+    "name": "Radzionków",
+    "label": "Radzionków, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-922, Polska"
+   },
+   {
+    "lat": 50.40151,
+    "lng": 18.9033,
+    "name": "Radzionków",
+    "label": "Radzionków, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 41-922, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:53:07.943Z"
+ },
+ "v2|Siewierz|18.17,50.42,19.57,49.52": {
+  "list": [],
+  "at": "2026-12-20T19:53:08.924Z"
+ },
+ "v2|Przemsza Siewierz|18.17,50.42,19.57,49.52": {
+  "list": [],
+  "at": "2026-12-20T19:53:10.053Z"
+ },
+ "v2|Zbrosławice|18.17,50.42,19.57,49.52": {
+  "list": [
+   {
+    "lat": 50.41557,
+    "lng": 18.7522,
+    "name": "Zbrosławice",
+    "label": "Zbrosławice, gmina Zbrosławice, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-674, Polska"
+   },
+   {
+    "lat": 50.40788,
+    "lng": 18.73207,
+    "name": "gmina Zbrosławice",
+    "label": "gmina Zbrosławice, powiat tarnogórski, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:53:11.100Z"
+ },
+ "v2|Tarnowskie Góry|18.17,50.42,19.57,49.52": {
+  "list": [],
+  "at": "2026-12-20T19:53:12.394Z"
+ },
+ "v2|Gwarek Tarnowskie Góry|18.17,50.42,19.57,49.52": {
+  "list": [],
+  "at": "2026-12-20T19:53:13.346Z"
+ },
+ "v2|Góry|18.17,50.42,19.57,49.52": {
+  "list": [
+   {
+    "lat": 50.37511,
+    "lng": 19.34114,
+    "name": "Góry",
+    "label": "Góry, Łęka, Dąbrowa Górnicza, Górnośląsko-Zagłębiowska Metropolia, województwo śląskie, 42-522, Polska"
+   },
+   {
+    "lat": 49.83592,
+    "lng": 19.55887,
+    "name": "Góry",
+    "label": "Góry, Łękawica, gmina Stryszów, powiat wadowicki, województwo małopolskie, 34-124, Polska"
+   },
+   {
+    "lat": 49.81589,
+    "lng": 19.2283,
+    "name": "Góry",
+    "label": "Góry, Kozubnik, Porąbka, gmina Porąbka, powiat bielski, województwo śląskie, 43-353, Polska"
+   },
+   {
+    "lat": 49.72139,
+    "lng": 18.72806,
+    "name": "Góry",
+    "label": "Góry, Goleszów, gmina Goleszów, powiat cieszyński, województwo śląskie, 43-445, Polska"
+   },
+   {
+    "lat": 50.10139,
+    "lng": 19.405,
+    "name": "Góry",
+    "label": "Góry, Pogorzyce, gmina Chrzanów, powiat chrzanowski, województwo małopolskie, 32-555, Polska"
+   },
+   {
+    "lat": 50.10194,
+    "lng": 19.39917,
+    "name": "Góry",
+    "label": "Góry, Zagórze, gmina Babice, powiat chrzanowski, województwo małopolskie, 32-555, Polska"
+   },
+   {
+    "lat": 49.85924,
+    "lng": 19.38563,
+    "name": "Góra",
+    "label": "Góra, Inwałd, gmina Andrychów, powiat wadowicki, województwo małopolskie, 34-125, Polska"
+   },
+   {
+    "lat": 49.58103,
+    "lng": 19.28149,
+    "name": "Góra",
+    "label": "Góra, Sopotnia Wielka, gmina Jeleśnia, powiat żywiecki, województwo śląskie, 34-341, Polska"
+   },
+   {
+    "lat": 49.90556,
+    "lng": 19.32861,
+    "name": "Góra",
+    "label": "Góra, Nidek, gmina Wieprz, powiat wadowicki, województwo małopolskie, 34-122, Polska"
+   }
+  ],
+  "at": "2026-12-20T19:53:14.564Z"
+ },
+ "v2|Częstochowa|18.17,50.42,19.57,49.52": {
+  "list": [],
+  "at": "2026-12-20T19:53:15.601Z"
+ },
+ "v2|Victoria Częstochowa|18.17,50.42,19.57,49.52": {
+  "list": [],
+  "at": "2026-12-20T19:53:16.818Z"
+ },
+ "v2|Unia Rędziny|18.06,50.70,19.46,49.80": {
+  "list": [],
+  "at": "2026-12-20T19:54:05.158Z"
+ },
+ "v2|Zieloni Żarki|18.06,50.70,19.46,49.80": {
+  "list": [],
+  "at": "2026-12-20T19:54:06.556Z"
+ }
+}

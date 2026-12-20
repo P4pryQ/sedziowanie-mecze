@@ -1,0 +1,7 @@
+{
+  "_opis": "Ręczne uzupełnienia dla tools/fetch-90minut.mjs. teams: drużyny spoza tabel 90minut (np. gdy strona była niedostępna), pola jak w data/senior_teams.json (wymagane: name; opcjonalnie id, town, league, lat, lng, isSenior). coords: współrzędne nadpisujące geokodowanie (gdy OpenStreetMap zwraca złą wieś o tej samej nazwie).",
+  "teams": [],
+  "coords": {
+    "90m-3961": { "lat": 50.3833, "lng": 19.1333, "_": "Iskra Psary – Psary, gmina Psary (powiat będziński)" }
+  }
+}

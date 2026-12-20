@@ -1,0 +1,94 @@
+{
+  "id": "./",
+  "name": "Sędziowanie – mecze i rozliczenia",
+  "short_name": "Sędziowanie",
+  "description": "Ewidencja sędziowanych meczów, weryfikacja przelewów oraz podsumowania miesięcy, rund i sezonów. Działa offline.",
+  "lang": "pl",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f4f5f7",
+  "theme_color": "#1b64be",
+  "categories": ["sports", "finance", "productivity"],
+  "prefer_related_applications": false,
+  "launch_handler": { "client_mode": ["navigate-existing", "auto"] },
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dodaj mecz",
+      "short_name": "Nowy mecz",
+      "description": "Otwórz formularz nowego meczu",
+      "url": "./#/nowy",
+      "icons": [{ "src": "icons/shortcut-add.png", "sizes": "96x96", "type": "image/png" }]
+    },
+    {
+      "name": "Rozliczenia miesięczne",
+      "short_name": "Rozliczenia",
+      "description": "Weryfikacja przelewu za miesiąc",
+      "url": "./#/rozliczenia",
+      "icons": [{ "src": "icons/shortcut-settle.png", "sizes": "96x96", "type": "image/png" }]
+    },
+    {
+      "name": "Podsumowania",
+      "short_name": "Podsumowania",
+      "description": "Miesiące, rundy i sezony",
+      "url": "./#/podsumowania",
+      "icons": [{ "src": "icons/shortcut-summary.png", "sizes": "96x96", "type": "image/png" }]
+    },
+    {
+      "name": "Drużyny i mapa boisk",
+      "short_name": "Mapa boisk",
+      "description": "Sędziowane drużyny i odwiedzone boiska",
+      "url": "./#/druzyny",
+      "icons": [{ "src": "icons/shortcut-map.png", "sizes": "96x96", "type": "image/png" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/desktop-matches.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Lista meczów z filtrami i gęstą tabelą (Windows)"
+    },
+    {
+      "src": "screenshots/desktop-summaries.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Podsumowania miesięcy, rund i sezonów (Windows)"
+    },
+    {
+      "src": "screenshots/mobile-matches.png",
+      "sizes": "412x915",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Lista meczów na telefonie z Androidem"
+    },
+    {
+      "src": "screenshots/mobile-settlements.png",
+      "sizes": "412x915",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Weryfikacja przelewu za miesiąc (Android)"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "./index.html",
+      "accept": {
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": [".xlsx"],
+        "text/csv": [".csv"]
+      }
+    }
+  ]
+}

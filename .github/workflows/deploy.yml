@@ -1,0 +1,66 @@
+name: Testy i wdrożenie na GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Spójność PWA (manifest, ikony, cache SW)
+        run: node tools/verify-pwa.mjs
+      - name: Testy parsera importu i modelu
+        run: node tests/import.test.mjs
+      - name: Testy drużyn (parser 90minut, dopasowanie nazw, aliasy)
+        run: node tests/teams.test.mjs
+      - name: Test E2E w Chrome headless
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: node tests/e2e.test.mjs
+      - name: Test synchronizacji (3 urządzenia, atrapa API GitHuba)
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: node tests/sync.test.mjs
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: test
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Przygotuj katalog strony (bez narzędzi i testów)
+        run: |
+          mkdir -p _site
+          cp -r index.html manifest.json service-worker.js .nojekyll css js vendor icons screenshots data _site/
+          # .well-known/assetlinks.json – tylko jeśli używasz domeny własnej / strony użytkownika (patrz README)
+          if [ -d .well-known ]; then cp -r .well-known _site/; fi
+          # Nowa wersja cache SW przy każdym wdrożeniu → klienci dostaną aktualizację.
+          sed -i "s/^const VERSION = '.*';/const VERSION = '${GITHUB_SHA::8}';/" _site/service-worker.js
+          grep -n "^const VERSION" _site/service-worker.js
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
